@@ -1,0 +1,93 @@
+{
+  "code": "29-1051.00",
+  "title": "Pharmacists",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you explain the process you follow to verify the identity, strength, and purity of medications before dispensing them?",
+      "model_answer": "Before dispensing medications, I follow a systematic process that includes checking the medication against the prescription for accuracy. I verify the identity by cross-referencing the drug with our database and checking its physical characteristics. For strength and purity, I conduct tests as needed, such as using a spectrophotometer for certain compounds. This ensures that the medication meets the required standards and is safe for patient use.",
+      "what_they_look_for": "Understanding of pharmaceutical standards and attention to detail."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Describe your experience with compounding medications. What steps do you take to ensure accuracy and safety?",
+      "model_answer": "In my previous role, I compounded medications regularly, particularly for patients with specific needs. I start by reviewing the prescription thoroughly, then I measure and weigh ingredients using calibrated equipment. I follow strict aseptic techniques to prevent contamination and double-check my calculations. After compounding, I label the medication accurately and document the process in our system. This meticulous approach minimizes errors and ensures patient safety.",
+      "what_they_look_for": "Experience with compounding and adherence to safety protocols."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What software systems are you familiar with for managing pharmacy operations and patient records?",
+      "model_answer": "I have extensive experience with Epic Systems and MEDITECH for managing patient records and pharmacy operations. I use these systems to track prescriptions, manage inventory, and ensure compliance with regulations. Additionally, I am proficient in Microsoft Office Suite, which I use for reporting and data analysis. My familiarity with these tools allows me to streamline processes and improve efficiency in the pharmacy.",
+      "what_they_look_for": "Familiarity with relevant software and ability to leverage technology."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "How do you stay updated on new medications and pharmaceutical developments?",
+      "model_answer": "I stay updated on new medications and developments by subscribing to professional journals like the American Journal of Health-System Pharmacy. I also attend continuing education workshops and participate in webinars. Networking with colleagues and attending pharmacy conferences helps me exchange knowledge and insights about the latest trends and best practices in the field.",
+      "what_they_look_for": "Commitment to continuous learning and professional development."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Can you describe a time when you identified a potential drug interaction? What steps did you take?",
+      "model_answer": "I once noticed a potential interaction between a patient's new prescription and their current medication for hypertension. I reviewed their profile and confirmed the risk of hypotension. I immediately contacted the prescribing physician to discuss my findings. Together, we adjusted the dosage and monitored the patient closely. This proactive approach ensured the patient's safety and reinforced the importance of communication in healthcare.",
+      "what_they_look_for": "Critical thinking and proactive problem-solving skills."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time you had to handle a difficult customer. What was the situation, and how did you resolve it?",
+      "model_answer": "In my previous position, a customer was upset because their prescription was delayed. I listened to their concerns and empathized with their frustration. I explained the reason for the delay and assured them I would expedite the process. I contacted the supplier and managed to get their medication within an hour. The customer appreciated my efforts and left satisfied, which reinforced my belief in the importance of communication and empathy in customer service.",
+      "what_they_look_for": "Customer service skills and ability to handle conflict."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a situation where you had to work as part of a team. What was your role, and what was the outcome?",
+      "model_answer": "I was part of a multidisciplinary team tasked with improving medication adherence among patients with chronic conditions. My role was to provide insights on medication management and patient education. I collaborated with nurses and physicians to create a comprehensive plan that included follow-up calls and educational materials. As a result, we saw a 20% increase in adherence rates over three months, which significantly improved patient outcomes.",
+      "what_they_look_for": "Teamwork and collaboration skills."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Can you give an example of a time when you had to make a quick decision under pressure? What was the situation and the result?",
+      "model_answer": "During a busy shift, a patient came in with a prescription for a medication that was on backorder. The patient was in pain and needed relief immediately. I quickly assessed their medical history and determined that an alternative medication could be safely prescribed. I contacted the physician, who approved the change. The patient received their medication within the hour, which alleviated their discomfort and reinforced the importance of quick thinking in patient care.",
+      "what_they_look_for": "Ability to make decisions under pressure and prioritize patient care."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work as a pharmacist?",
+      "model_answer": "I am motivated by the opportunity to make a positive impact on patients' lives. Being able to educate patients about their medications and help them manage their health is incredibly rewarding. I also enjoy the challenge of staying informed about new developments in the pharmaceutical field and applying that knowledge to improve patient care.",
+      "what_they_look_for": "Passion for the profession and understanding of the role."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this role?",
+      "model_answer": "Based on my research and understanding of the market, I believe a salary range of $100,000 to $120,000 is appropriate for my experience and the responsibilities of this role. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the organization.",
+      "what_they_look_for": "Realistic salary expectations and willingness to negotiate."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "How do you ensure a good fit with the company culture?",
+      "model_answer": "I believe that a good fit with company culture is essential for both personal and professional growth. I prioritize open communication, collaboration, and a commitment to patient care, which aligns with your organization's values. During my research, I noticed your emphasis on teamwork and continuous improvement, which resonates with my work ethic and approach to pharmacy practice.",
+      "what_they_look_for": "Alignment with company values and culture."
+    }
+  ],
+  "prep_checklist": [
+    "Review the latest pharmaceutical guidelines and updates on medications.",
+    "Practice answering STAR-style behavioral questions with a friend or mentor.",
+    "Familiarize yourself with the specific software used in the pharmacy you're interviewing for.",
+    "Prepare questions to ask the interviewer about their pharmacy operations and team dynamics.",
+    "Research the company's culture and values to align your answers accordingly.",
+    "Gather examples from your past experiences that demonstrate your skills and problem-solving abilities.",
+    "Dress professionally and plan your journey to ensure you arrive on time."
+  ]
+}

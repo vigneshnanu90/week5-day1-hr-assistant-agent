@@ -1,0 +1,93 @@
+{
+  "code": "15-1254.00",
+  "title": "Web Developers",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you explain the difference between REST and GraphQL?",
+      "model_answer": "REST is an architectural style that uses standard HTTP methods to interact with resources, while GraphQL is a query language that allows clients to request only the data they need. With REST, you often have multiple endpoints for different resources, whereas GraphQL has a single endpoint that can return complex data structures in one request. This can lead to more efficient data retrieval and reduced over-fetching or under-fetching of data.",
+      "what_they_look_for": "Understanding of web service architectures and ability to articulate differences."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "How do you optimize a website's performance?",
+      "model_answer": "To optimize a website's performance, I focus on several key areas: minimizing HTTP requests by combining files, using asynchronous loading for JavaScript, optimizing images for faster loading, and implementing caching strategies. Additionally, I utilize tools like Google PageSpeed Insights to identify bottlenecks and ensure that the server response times are minimized. This holistic approach helps in achieving a faster and more responsive user experience.",
+      "what_they_look_for": "Knowledge of performance optimization techniques and tools."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What is your experience with version control systems, particularly Git?",
+      "model_answer": "I have extensive experience using Git for version control in collaborative projects. I regularly use branching strategies to manage features and bug fixes, and I am familiar with commands like merge, rebase, and cherry-pick. Additionally, I utilize GitHub for code reviews and pull requests, ensuring that all changes are documented and reviewed before merging into the main branch.",
+      "what_they_look_for": "Familiarity with version control practices and collaboration."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What programming languages are you proficient in, and how have you used them in your projects?",
+      "model_answer": "I am proficient in JavaScript, HTML, and CSS for front-end development, and I also have experience with back-end languages like C# and Go. In my last project, I used JavaScript with React to build a dynamic user interface, while C# was utilized for the server-side logic, allowing for seamless data interaction between the client and server.",
+      "what_they_look_for": "Technical skills and practical application in projects."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Can you describe a challenging bug you encountered and how you resolved it?",
+      "model_answer": "In a recent project, I faced a bug where the application would crash under heavy load. After analyzing the server logs and using debugging tools, I discovered a memory leak in the API calls. I refactored the code to optimize memory usage and implemented better error handling. This not only resolved the issue but also improved the overall stability of the application under load.",
+      "what_they_look_for": "Problem-solving skills and technical troubleshooting."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a time when you had to work with a difficult team member. How did you handle it?",
+      "model_answer": "In a previous project, I worked with a team member who was resistant to feedback. I scheduled a one-on-one meeting to discuss our differences and understand their perspective. By actively listening and addressing their concerns, we found common ground. This improved our collaboration and ultimately led to a successful project delivery. The experience taught me the importance of open communication in teamwork.",
+      "what_they_look_for": "Interpersonal skills and conflict resolution."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time you had to meet a tight deadline. How did you manage your time?",
+      "model_answer": "During a project, we had a sudden deadline change that required us to deliver a feature two weeks early. I prioritized tasks by breaking down the project into smaller, manageable parts and used a Kanban board to track progress. I also communicated with my team to delegate tasks effectively. We successfully met the deadline, and the feature was well-received by the client, which boosted team morale.",
+      "what_they_look_for": "Time management and ability to work under pressure."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Give an example of a project where you took the lead. What challenges did you face?",
+      "model_answer": "I led a project to redesign a client's website. One major challenge was aligning the diverse opinions of stakeholders. To address this, I organized workshops to gather input and facilitate discussions. I also created wireframes to visualize ideas, which helped in reaching a consensus. The project was completed on time and exceeded the client's expectations, showcasing my leadership and project management skills.",
+      "what_they_look_for": "Leadership abilities and handling project challenges."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work as a web developer?",
+      "model_answer": "I am motivated by the opportunity to create impactful user experiences and solve complex problems through technology. I find satisfaction in seeing my work come to life and positively affect users. Additionally, I enjoy staying updated with the latest web technologies, which fuels my passion for continuous learning in this field.",
+      "what_they_look_for": "Understanding of personal motivation and passion for the role."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this role?",
+      "model_answer": "Based on my research and understanding of the industry standards for web developers with my level of experience, I believe a salary range of $80,000 to $95,000 is appropriate. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the company.",
+      "what_they_look_for": "Realistic salary expectations and negotiation skills."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "How do you ensure a good cultural fit within a team?",
+      "model_answer": "I believe that a good cultural fit is about shared values and open communication. I make an effort to understand the team's dynamics and contribute positively by being respectful and collaborative. I also value diversity and believe that different perspectives enhance creativity and problem-solving, which is essential in a development environment.",
+      "what_they_look_for": "Awareness of team dynamics and cultural fit."
+    }
+  ],
+  "prep_checklist": [
+    "Review the latest web development trends and technologies.",
+    "Practice coding challenges on platforms like LeetCode or HackerRank.",
+    "Prepare specific examples from past experiences using the STAR method.",
+    "Research the company culture and values to align your answers.",
+    "Prepare questions to ask the interviewer about the team and projects.",
+    "Familiarize yourself with version control systems and collaborative tools.",
+    "Review common web performance optimization techniques."
+  ]
+}

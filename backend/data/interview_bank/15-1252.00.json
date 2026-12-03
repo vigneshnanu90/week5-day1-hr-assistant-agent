@@ -1,0 +1,91 @@
+{
+  "code": "15-1252.00",
+  "title": "Software Developers",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you explain the difference between REST and SOAP web services?",
+      "model_answer": "REST (Representational State Transfer) is an architectural style that uses standard HTTP methods and is stateless, allowing for easier scalability and integration with web technologies. SOAP (Simple Object Access Protocol), on the other hand, is a protocol that relies on XML for message formatting and typically requires more overhead due to its strict standards and security features. In my previous project, we opted for REST due to its simplicity and better performance for our mobile application, which needed quick responses and lower bandwidth usage.",
+      "what_they_look_for": "Understanding of web services and their applications."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Describe your experience with containerization technologies like Docker. How have you used it in your projects?",
+      "model_answer": "I have extensively used Docker to create isolated environments for my applications, which simplifies dependency management and deployment. In my last project, I containerized a microservices architecture, allowing each service to run independently while ensuring consistent environments across development, testing, and production. This approach reduced deployment time by 30% and minimized 'it works on my machine' issues.",
+      "what_they_look_for": "Experience with containerization and its benefits."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What is your approach to debugging a complex software issue?",
+      "model_answer": "When debugging a complex issue, I start by replicating the problem to understand its context. I then use logging and debugging tools to trace the code execution and identify where things go wrong. For instance, in a recent project, I encountered a memory leak that I traced back to improper resource management in a third-party library. I collaborated with the library maintainers to fix the issue, which improved the application's stability significantly.",
+      "what_they_look_for": "Problem-solving skills and debugging methodology."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What programming languages are you most comfortable with and why?",
+      "model_answer": "I am most comfortable with JavaScript and Python. JavaScript is essential for front-end development, and I enjoy using frameworks like React to build interactive user interfaces. Python, on the other hand, is great for backend development and data analysis due to its simplicity and powerful libraries. I have used both languages in various projects, allowing me to create full-stack applications efficiently.",
+      "what_they_look_for": "Proficiency in relevant programming languages."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Can you explain how you would implement a CI/CD pipeline for a software project?",
+      "model_answer": "To implement a CI/CD pipeline, I would start by setting up a version control system like Git and integrating it with a CI tool such as Jenkins or GitHub Actions. I would configure automated tests to run on every commit, ensuring that code changes do not break existing functionality. After successful tests, I would automate the deployment process to staging and production environments using tools like Docker and Kubernetes. This approach has helped my previous team reduce deployment time by 50% and improved overall code quality.",
+      "what_they_look_for": "Understanding of CI/CD processes and tools."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a time when you had to work under a tight deadline. How did you manage your time?",
+      "model_answer": "In my previous role, we had a project with a very tight deadline due to a client request. I prioritized tasks by breaking the project into smaller, manageable parts and set milestones for each. I communicated regularly with my team to ensure we were aligned and focused on the most critical features first. As a result, we delivered the project on time, and the client was very satisfied with the outcome, which led to additional work from them.",
+      "what_they_look_for": "Time management and prioritization skills."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Tell me about a time you faced a significant technical challenge. What was the situation, and how did you resolve it?",
+      "model_answer": "I once worked on a project where we needed to integrate a legacy system with a new application. The legacy system had outdated documentation and was poorly understood. I organized a series of meetings with stakeholders to gather as much information as possible and then created a prototype to test the integration. After several iterations and feedback sessions, we successfully integrated the systems, which improved data flow and user experience significantly.",
+      "what_they_look_for": "Problem-solving abilities and resilience."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "How do you handle feedback, especially if it is critical? Can you provide an example?",
+      "model_answer": "I view feedback as an opportunity for growth. In one instance, a code review revealed that my implementation did not follow the team's coding standards. Instead of being defensive, I took the feedback constructively, asked for clarification, and made the necessary adjustments. This experience not only improved my coding practices but also strengthened my relationship with my peers, as they appreciated my willingness to learn.",
+      "what_they_look_for": "Openness to feedback and adaptability."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work in software development?",
+      "model_answer": "I am motivated by the challenge of solving complex problems and the opportunity to create impactful software that improves users' lives. I enjoy the continuous learning aspect of the field, as technology is always evolving, and I strive to stay updated with the latest trends and tools. This passion drives me to deliver high-quality work and contribute positively to my team.",
+      "what_they_look_for": "Understanding of personal motivation and passion for the field."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this role?",
+      "model_answer": "Based on my research and the industry standards for this role, along with my experience and skills, I am looking for a salary in the range of $90,000 to $110,000. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the company.",
+      "what_they_look_for": "Realistic salary expectations and negotiation skills."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "How do you see yourself contributing to our company culture?",
+      "model_answer": "I believe in fostering a collaborative and inclusive environment, where team members feel valued and empowered to share their ideas. I enjoy mentoring junior developers and sharing knowledge, which can help build a strong team dynamic. I also appreciate a culture that encourages innovation and continuous improvement, and I would actively participate in initiatives that promote these values.",
+      "what_they_look_for": "Cultural fit and alignment with company values."
+    }
+  ],
+  "prep_checklist": [
+    "Review common programming languages and frameworks relevant to the role.",
+    "Practice explaining technical concepts clearly and concisely.",
+    "Prepare specific examples for behavioral questions using the STAR method.",
+    "Research the company culture and values to align your answers accordingly.",
+    "Review your past projects and be ready to discuss your contributions and challenges faced."
+  ]
+}

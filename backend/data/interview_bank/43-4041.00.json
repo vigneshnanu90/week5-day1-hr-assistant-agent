@@ -1,0 +1,93 @@
+{
+  "code": "43-4041.00",
+  "title": "Credit Authorizers, Checkers, and Clerks",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What steps do you take to evaluate a customer's creditworthiness?",
+      "model_answer": "To evaluate a customer's creditworthiness, I first gather their personal and financial information through an interview. Then, I analyze their credit history using credit reports from bureaus like Equifax or Experian. I also check their payment history and any outstanding debts. Finally, I compare this data against our company's credit standards to make an informed decision.",
+      "what_they_look_for": "Understanding of credit evaluation processes and tools."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you explain how you would use Microsoft Excel to track customer payments?",
+      "model_answer": "I would create a spreadsheet in Excel to log customer payments, including columns for customer names, account numbers, payment dates, and amounts. I would use formulas to calculate totals and track outstanding balances. Additionally, I could set up conditional formatting to highlight overdue payments, making it easier to follow up with customers.",
+      "what_they_look_for": "Proficiency in Excel and ability to manage data effectively."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Describe your experience with credit analysis software. Which tools have you used and how did they assist you?",
+      "model_answer": "I have extensive experience using credit analysis software like SAP and financial accounting tools. For example, I used SAP to pull detailed reports on customer credit histories, which helped me identify trends in payment behavior. This allowed me to make more accurate credit decisions and reduce the risk of defaults.",
+      "what_they_look_for": "Familiarity with industry-standard software and analytical skills."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What information do you typically verify when assessing a credit application?",
+      "model_answer": "When assessing a credit application, I typically verify the applicant's identity, employment history, income level, and any existing debts. I also check public records for bankruptcies or liens and contact references to confirm their reliability. This thorough verification process helps ensure that I make informed credit decisions.",
+      "what_they_look_for": "Attention to detail and thoroughness in the verification process."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "How do you handle discrepancies in a customer's credit report?",
+      "model_answer": "When I encounter discrepancies in a customer's credit report, I first reach out to the customer to discuss the issue. I gather any additional information they may have and then contact the credit bureau to dispute the inaccuracies. I ensure to document all communications and follow up until the issue is resolved.",
+      "what_they_look_for": "Problem-solving skills and ability to handle sensitive situations."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time you had to deal with a difficult customer. What was the situation, and how did you handle it?",
+      "model_answer": "In my previous role, a customer was upset about a denied credit application. I listened to their concerns and empathized with their situation. I explained the reasons for the denial clearly and offered to review their application again if they provided additional documentation. This approach calmed the customer, and they appreciated my willingness to help. As a result, we were able to resolve the issue amicably.",
+      "what_they_look_for": "Customer service skills and conflict resolution abilities."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Describe a situation where you had to make a tough decision regarding credit approval. What was the outcome?",
+      "model_answer": "I once had to decide on a credit application from a customer with a borderline credit score. After reviewing their history, I noticed they had a consistent payment record but also a recent late payment. I decided to approve the application with a lower credit limit and set up a follow-up review in six months. This decision allowed the customer to rebuild their credit while minimizing our risk. They successfully managed their payments, and we later increased their limit based on their improved history.",
+      "what_they_look_for": "Judgment and decision-making skills."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Can you give an example of how you improved a process in your previous job?",
+      "model_answer": "In my last position, I noticed that our credit application review process was taking too long due to manual data entry. I proposed implementing a standardized digital form that integrated with our existing software. After the change, we reduced processing time by 30%, which improved customer satisfaction and allowed us to handle a higher volume of applications.",
+      "what_they_look_for": "Initiative and ability to drive improvements."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work in credit authorization and analysis?",
+      "model_answer": "I am motivated by the challenge of analyzing financial data and making decisions that can significantly impact individuals' lives. I enjoy helping people access credit responsibly while ensuring that our company mitigates risks. The balance of customer service and analytical work in this role is what drives my passion.",
+      "what_they_look_for": "Genuine interest in the role and industry."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this role?",
+      "model_answer": "Based on my research and understanding of the industry standards for this position, I believe a salary range of $45,000 to $55,000 is appropriate, considering my experience and skills. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the company.",
+      "what_they_look_for": "Realistic salary expectations and negotiation skills."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "How do you see yourself fitting into our company culture?",
+      "model_answer": "I believe I would fit well into your company culture because I value teamwork and open communication, which I understand are key components of your environment. I appreciate a workplace that encourages collaboration and continuous learning, and I am eager to contribute to a positive atmosphere while also growing professionally alongside my colleagues.",
+      "what_they_look_for": "Cultural fit and alignment with company values."
+    }
+  ],
+  "prep_checklist": [
+    "Research the company and its values to align your answers with their culture.",
+    "Practice your responses to the STAR behavioral questions to ensure clarity and conciseness.",
+    "Familiarize yourself with the technical tools mentioned in the job description, like SAP and Excel.",
+    "Prepare examples from your past experiences that highlight your skills and achievements relevant to the role.",
+    "Review common credit analysis procedures and regulations to demonstrate your knowledge during the interview.",
+    "Dress professionally and arrive on time for the interview to make a positive first impression.",
+    "Prepare thoughtful questions to ask the interviewer about the role and company."
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "code": "25-2031.00",
+  "title": "Secondary School Teachers, Except Special and Career/Technical Education",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "How do you adapt your teaching methods to accommodate different learning styles in your classroom?",
+      "model_answer": "In my classroom, I first assess the learning styles of my students through surveys and informal observations. For instance, if I notice that some students are visual learners, I incorporate more diagrams and videos into my lessons. For auditory learners, I use discussions and lectures. I also create hands-on activities for kinesthetic learners. By providing varied instructional materials and methods, I ensure that all students can engage with the content effectively and meet their individual learning needs.",
+      "what_they_look_for": "Ability to differentiate instruction and understand student needs."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Can you describe your experience with using technology in the classroom? Which tools do you find most effective?",
+      "model_answer": "I have extensive experience using various educational technologies, such as Google Classroom and Flipgrid. For example, I used Google Classroom to streamline assignment submissions and feedback, which improved communication with students and parents. I also found Flipgrid to be effective for encouraging student participation in discussions, as it allows students to express their thoughts in a video format. These tools not only enhance engagement but also help in tracking student progress more efficiently.",
+      "what_they_look_for": "Familiarity with educational technology and its application in teaching."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What strategies do you use to assess student understanding and progress?",
+      "model_answer": "I employ a mix of formative and summative assessments to gauge student understanding. For instance, I use quizzes and exit tickets for quick checks of understanding during lessons. Additionally, I incorporate project-based assessments that allow students to demonstrate their knowledge in a practical context. By analyzing the results of these assessments, I can tailor my instruction to address any gaps in understanding and provide targeted support where needed.",
+      "what_they_look_for": "Understanding of assessment strategies and ability to adapt teaching."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What subjects have you taught, and which do you feel most passionate about?",
+      "model_answer": "I have taught English and Social Studies at the secondary level, but I am most passionate about English literature. I love exploring different texts with students and helping them connect themes to their own lives. I find it rewarding to see students develop their analytical skills and gain a deeper appreciation for literature throughout the course.",
+      "what_they_look_for": "Subject matter expertise and enthusiasm for teaching."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "How do you handle classroom management and maintain a positive learning environment?",
+      "model_answer": "I believe that establishing clear expectations from the beginning is crucial for effective classroom management. I set rules collaboratively with my students, which fosters a sense of ownership. I also use positive reinforcement to encourage good behavior and address issues promptly and fairly. For example, if a student disrupts the class, I address it privately to understand their perspective and find a solution together, which helps maintain a respectful and productive classroom atmosphere.",
+      "what_they_look_for": "Ability to manage classroom dynamics and create a positive environment."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a time when you had to deal with a difficult student. What was the situation, and how did you handle it?",
+      "model_answer": "In my previous role, I had a student who frequently disrupted class and was disengaged. I scheduled a one-on-one meeting with him to understand his challenges. I discovered he was struggling with the material and felt frustrated. I provided additional resources and tailored my teaching to his needs. Over time, he became more engaged and improved academically. This experience taught me the importance of addressing individual student needs and building relationships.",
+      "what_they_look_for": "Conflict resolution skills and ability to support students."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Can you provide an example of a successful lesson plan you implemented? What made it successful?",
+      "model_answer": "I designed a lesson plan around Shakespeare's 'Romeo and Juliet' that included a mix of group discussions, role-playing, and multimedia presentations. The success of the lesson stemmed from the interactive elements that engaged students and allowed them to explore the themes deeply. The feedback was overwhelmingly positive, with students expressing that they felt more connected to the material. This experience reinforced my belief in the power of active learning strategies.",
+      "what_they_look_for": "Creativity in lesson planning and effectiveness of teaching methods."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time when you collaborated with other teachers or staff. What was the project, and what was your role?",
+      "model_answer": "I collaborated with the science department to create an interdisciplinary project that combined English and science. We had students research environmental issues and write persuasive essays on solutions. My role was to guide the writing process and ensure that students effectively communicated their ideas. The project not only enhanced student learning but also fostered a sense of community among the teachers involved, as we shared resources and strategies.",
+      "what_they_look_for": "Teamwork and collaboration skills."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to be a teacher, and why do you want to work at our school?",
+      "model_answer": "I am motivated by the opportunity to inspire and empower students to reach their full potential. I want to work at your school because I admire your commitment to fostering a supportive learning environment and your emphasis on professional development for teachers. I believe that my teaching philosophy aligns well with your school's values, and I am excited about the possibility of contributing to your community.",
+      "what_they_look_for": "Alignment with school values and genuine motivation."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this position?",
+      "model_answer": "Based on my research and understanding of the role, I believe a salary range of $50,000 to $60,000 is appropriate, considering my experience and the responsibilities of the position. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the school.",
+      "what_they_look_for": "Realistic salary expectations and openness to negotiation."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "How do you stay current with educational trends and teaching strategies?",
+      "model_answer": "I regularly attend professional development workshops and educational conferences to stay updated on the latest teaching strategies and trends. I also subscribe to several educational journals and participate in online forums where educators share best practices. This continuous learning helps me refine my teaching methods and implement innovative approaches in my classroom.",
+      "what_they_look_for": "Commitment to professional development and lifelong learning."
+    }
+  ],
+  "prep_checklist": [
+    "Review the school’s mission and values to align your answers with their culture.",
+    "Prepare specific examples from your teaching experience to illustrate your skills.",
+    "Practice answering STAR-style questions to articulate your experiences clearly.",
+    "Familiarize yourself with the curriculum and any specific programs used at the school.",
+    "Research current educational trends and technologies relevant to your teaching subject."
+  ]
+}

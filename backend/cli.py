@@ -1,3 +1,11 @@
+"""Terminal version of the HR assistant (the original Week 5 Day 1 assignment).
+
+Run from the repository root or the backend folder:
+    python backend/cli.py
+
+The web app (app/) builds on the same AutoGen AssistantAgent setup.
+"""
+
 import asyncio
 
 from autogen_agentchat.agents import AssistantAgent

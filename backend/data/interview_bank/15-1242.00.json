@@ -1,0 +1,91 @@
+{
+  "code": "15-1242.00",
+  "title": "Database Administrators",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you explain the differences between SQL and NoSQL databases?",
+      "model_answer": "SQL databases are relational and use structured query language for defining and manipulating data, while NoSQL databases are non-relational and can handle unstructured data. For example, SQL databases like MySQL enforce a schema, making them ideal for complex queries, while NoSQL databases like MongoDB provide flexibility in data storage, which is beneficial for applications with rapidly changing data structures.",
+      "what_they_look_for": "Understanding of database types and their use cases."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Describe a time when you had to optimize a slow-performing database. What steps did you take?",
+      "model_answer": "In my previous role, I noticed a significant slowdown in our customer database. I first analyzed the query performance using the database's built-in tools and identified several inefficient queries. I then optimized these queries by adding appropriate indexes and restructuring them for better performance. After implementing these changes, the database response time improved by over 50%, significantly enhancing user experience.",
+      "what_they_look_for": "Problem-solving skills and ability to optimize database performance."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What are some common security measures you implement to protect databases?",
+      "model_answer": "I typically implement measures such as encryption for data at rest and in transit, regular audits of user access levels, and the use of firewalls to restrict unauthorized access. Additionally, I ensure that all software is up to date with the latest security patches to mitigate vulnerabilities.",
+      "what_they_look_for": "Knowledge of database security best practices."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What is normalization, and why is it important in database design?",
+      "model_answer": "Normalization is the process of organizing data in a database to reduce redundancy and improve data integrity. It's important because it helps ensure that the database is efficient and that updates to data only need to occur in one place, reducing the risk of inconsistencies.",
+      "what_they_look_for": "Understanding of database design principles."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "How do you handle database backups and disaster recovery?",
+      "model_answer": "I implement a comprehensive backup strategy that includes full, differential, and transaction log backups, depending on the criticality of the data. I also regularly test the recovery process to ensure that we can restore data quickly in case of a disaster, minimizing downtime and data loss.",
+      "what_they_look_for": "Experience with backup and recovery processes."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time when you had to work under pressure to meet a deadline. How did you handle it?",
+      "model_answer": "In my last position, we had a critical project that required a database migration within a tight deadline. I prioritized tasks, delegated responsibilities to my team, and maintained open communication to ensure everyone was aligned. We successfully completed the migration on time, and the client was very pleased with the outcome, which strengthened our relationship.",
+      "what_they_look_for": "Ability to work under pressure and manage time effectively."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a situation where you had to collaborate with a team to solve a complex problem. What was your role?",
+      "model_answer": "We faced a challenge with data inconsistency across multiple databases. I took the initiative to organize a meeting with the stakeholders from different departments to discuss the issue. My role was to facilitate the discussion, gather requirements, and propose a unified data management strategy. This collaboration led to a successful implementation that improved data accuracy across the board.",
+      "what_they_look_for": "Teamwork and collaboration skills."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Can you give an example of a time when you had to learn a new technology quickly? How did you approach it?",
+      "model_answer": "When our company decided to migrate to Amazon Redshift, I had limited experience with it. I dedicated time to online courses and documentation, and I set up a test environment to experiment with its features. Within a few weeks, I was able to implement a successful data warehousing solution, which improved our reporting capabilities significantly.",
+      "what_they_look_for": "Adaptability and willingness to learn."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What motivates you to work as a Database Administrator?",
+      "model_answer": "I am motivated by the challenge of solving complex problems and the satisfaction of ensuring that data is organized and accessible. I enjoy the continuous learning aspect of the role, as technology is always evolving, and I find it rewarding to implement solutions that enhance performance and security.",
+      "what_they_look_for": "Understanding of personal motivation and alignment with the role."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What are your salary expectations for this role?",
+      "model_answer": "Based on my research and the industry standards for this position, I believe a salary in the range of $80,000 to $100,000 is appropriate, considering my experience and the skills I bring to the table. However, I am open to discussing this further based on the overall compensation package.",
+      "what_they_look_for": "Realistic salary expectations and negotiation skills."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "How do you see yourself fitting into our company culture?",
+      "model_answer": "I value collaboration and open communication, which I understand are key aspects of your company culture. I appreciate a work environment that encourages innovation and continuous improvement, and I believe my proactive approach to problem-solving aligns well with your team's values.",
+      "what_they_look_for": "Cultural fit and alignment with company values."
+    }
+  ],
+  "prep_checklist": [
+    "Review the job description and identify key responsibilities.",
+    "Research the company and its database technologies.",
+    "Practice answering STAR-style behavioral questions.",
+    "Prepare specific examples of past projects or challenges.",
+    "Familiarize yourself with common database management tools and best practices."
+  ]
+}

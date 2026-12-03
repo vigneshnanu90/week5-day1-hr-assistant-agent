@@ -1,0 +1,91 @@
+{
+  "code": "13-2051.00",
+  "title": "Financial and Investment Analysts",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you explain how you would value a company using discounted cash flow (DCF) analysis?",
+      "model_answer": "To value a company using DCF analysis, I would start by projecting the company's future cash flows for a specific period, typically five to ten years. I would then determine an appropriate discount rate, often using the weighted average cost of capital (WACC). After calculating the present value of the projected cash flows, I would also estimate the terminal value to account for cash flows beyond the projection period. Finally, I would sum these values to arrive at the total enterprise value, adjusting for debt and cash to find the equity value per share.",
+      "what_they_look_for": "Understanding of DCF methodology, ability to project cash flows, and knowledge of discount rates."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "What financial modeling techniques are you most familiar with, and how have you applied them in your previous roles?",
+      "model_answer": "I am proficient in several financial modeling techniques, including three-statement modeling, LBO modeling, and merger modeling. In my previous role, I built a three-statement model for a client looking to assess the impact of a potential acquisition. This model integrated the income statement, balance sheet, and cash flow statement, allowing us to forecast financial performance and assess the deal's viability. I also used sensitivity analysis to evaluate how changes in key assumptions would affect the outcomes.",
+      "what_they_look_for": "Experience with financial modeling, practical application, and analytical skills."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "How do you use Excel for financial analysis, and what advanced functions do you find most useful?",
+      "model_answer": "I use Excel extensively for financial analysis, employing functions such as VLOOKUP, INDEX-MATCH, and pivot tables for data manipulation and analysis. I also utilize advanced features like data validation and conditional formatting to enhance the clarity of my reports. For instance, I recently created a dynamic financial dashboard using Excel that allowed stakeholders to visualize key metrics and trends, making it easier to make informed decisions.",
+      "what_they_look_for": "Proficiency in Excel, familiarity with advanced functions, and ability to present data effectively."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Describe your experience with SQL and how you have used it in financial analysis. Can you provide an example?",
+      "model_answer": "I have experience using SQL to extract and manipulate financial data from databases. For example, in my last position, I wrote SQL queries to pull historical sales data for a client, which I then analyzed to identify trends and forecast future performance. This analysis helped the client make strategic decisions regarding inventory management and pricing strategies, ultimately improving their profit margins.",
+      "what_they_look_for": "SQL skills, ability to analyze data, and practical application in financial contexts."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What is the difference between a stock and a bond?",
+      "model_answer": "A stock represents ownership in a company, giving shareholders a claim on a portion of the company's assets and earnings. Stocks can provide dividends and capital appreciation. In contrast, a bond is a debt instrument where the issuer borrows money from investors and pays them interest over time, returning the principal at maturity. Bonds are typically considered less risky than stocks, as they have a fixed income and priority in case of liquidation.",
+      "what_they_look_for": "Basic understanding of financial instruments and their characteristics."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a time when you had to analyze a complex financial problem. What was the situation, and what was your approach?",
+      "model_answer": "In my previous role, we faced a situation where a client was experiencing declining profits due to rising costs. I was tasked with analyzing their financial statements and operational data. I gathered input from various departments and identified inefficiencies in their supply chain. I proposed a restructuring plan that included renegotiating supplier contracts and optimizing inventory management. As a result, the client was able to reduce costs by 15% within six months, stabilizing their profits.",
+      "what_they_look_for": "Analytical skills, problem-solving ability, and teamwork."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time when you had to present financial information to a non-financial audience. How did you ensure they understood?",
+      "model_answer": "I once presented a financial analysis to a group of marketing professionals who were not familiar with financial jargon. To ensure they understood, I focused on simplifying the data by using visuals like charts and graphs. I also explained key metrics in layman's terms and related them to their marketing strategies. After the presentation, I encouraged questions and provided examples relevant to their work. This approach helped them grasp the financial implications of their campaigns, leading to better budget decisions.",
+      "what_they_look_for": "Communication skills, ability to simplify complex information, and engagement with the audience."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Can you give an example of a time when you had to make a difficult decision based on financial data? What was the outcome?",
+      "model_answer": "In my last position, I had to decide whether to recommend a significant investment in a new technology for a client. The financial data indicated a potential return, but there were also risks involved. I conducted a thorough risk assessment and presented my findings to the management team, highlighting both the potential rewards and the risks. Ultimately, we decided to proceed with a smaller pilot project first. This approach allowed us to test the waters without committing fully, and the pilot was successful, leading to a larger investment later on.",
+      "what_they_look_for": "Decision-making skills, ability to assess risk, and strategic thinking."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work in financial analysis, and what do you find most rewarding about this field?",
+      "model_answer": "I am motivated by the challenge of analyzing complex data to uncover insights that can drive strategic decisions. I find it rewarding to help clients achieve their financial goals and see the tangible impact of my work on their success. The dynamic nature of the financial markets also keeps me engaged, as there is always something new to learn and adapt to.",
+      "what_they_look_for": "Passion for the field, understanding of personal motivation, and alignment with the role."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this role, and how did you arrive at that figure?",
+      "model_answer": "Based on my research of industry standards and my experience level, I believe a salary range of $80,000 to $95,000 is appropriate for this role. I arrived at this figure by considering my previous salary, the responsibilities of this position, and the value I can bring to the team through my skills and experience in financial analysis and investment strategy.",
+      "what_they_look_for": "Understanding of market rates, ability to justify salary expectations, and negotiation skills."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "How do you see yourself fitting into our company culture, and what values are most important to you in a workplace?",
+      "model_answer": "I believe I would fit well into your company culture, which emphasizes collaboration and innovation. I value teamwork and open communication, as I think they are essential for achieving the best outcomes in financial analysis. Additionally, I appreciate organizations that prioritize professional development, as I am committed to continuous learning and growth in my career. I am excited about the opportunity to contribute to a culture that aligns with my values.",
+      "what_they_look_for": "Cultural fit, understanding of company values, and personal alignment with the organization."
+    }
+  ],
+  "prep_checklist": [
+    "Review key financial concepts and terminology relevant to the role.",
+    "Practice creating financial models in Excel and using advanced functions.",
+    "Familiarize yourself with SQL basics and practice writing queries.",
+    "Prepare examples of past experiences using the STAR method for behavioral questions.",
+    "Research the company’s culture and values to align your answers accordingly."
+  ]
+}

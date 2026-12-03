@@ -1,0 +1,93 @@
+{
+  "code": "11-2021.00",
+  "title": "Marketing Managers",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you describe your experience with market research and how you utilize it to inform marketing strategies?",
+      "model_answer": "In my previous role, I led a market research project where we surveyed over 1,000 customers to understand their preferences and pain points. I analyzed the data using SQL and Excel, identifying key trends that informed our product development and marketing campaigns. This research helped us launch a new product line that increased our market share by 15% within the first year.",
+      "what_they_look_for": "Understanding of market research methodologies and their application in strategy development."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "What strategies do you use to develop pricing models that maximize profit while ensuring customer satisfaction?",
+      "model_answer": "I typically start with a cost-plus pricing strategy, ensuring all costs are covered, then analyze competitor pricing and customer willingness to pay. For instance, when launching a new service, I conducted a competitive analysis and customer surveys, which led to a tiered pricing model that increased our customer base by 20% while maintaining a healthy profit margin.",
+      "what_they_look_for": "Ability to balance profitability with customer satisfaction and knowledge of pricing strategies."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "How do you measure the success of a marketing campaign?",
+      "model_answer": "I measure success through a combination of KPIs, including ROI, customer engagement metrics, and conversion rates. For example, after launching a digital marketing campaign, I tracked website traffic and conversion rates using Google Analytics, which showed a 30% increase in leads generated compared to previous campaigns, confirming the campaign's effectiveness.",
+      "what_they_look_for": "Understanding of metrics and tools used to evaluate marketing performance."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What marketing tools and software are you proficient in?",
+      "model_answer": "I am proficient in Salesforce for CRM, Adobe Creative Cloud for design, and Microsoft Excel for data analysis. I regularly use these tools to create marketing materials, analyze campaign performance, and manage customer relationships effectively.",
+      "what_they_look_for": "Familiarity with relevant marketing tools and software."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Can you provide an example of how you have used data analytics to drive a marketing decision?",
+      "model_answer": "In my last position, I analyzed customer purchasing data to identify trends in buying behavior. This analysis revealed that a significant portion of our customers preferred bundled products. As a result, I proposed a new bundled offering that increased sales by 25% in the following quarter, demonstrating the power of data-driven decision-making.",
+      "what_they_look_for": "Ability to leverage data analytics for strategic marketing decisions."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a time when you had to manage a conflict within your team. What was the situation, and how did you handle it?",
+      "model_answer": "In a previous project, two team members disagreed on the direction of a campaign. I facilitated a meeting where each could express their viewpoints. I encouraged them to focus on our common goal and guided them to find a compromise that incorporated elements from both perspectives. This not only resolved the conflict but also led to a more creative campaign that exceeded our expectations.",
+      "what_they_look_for": "Conflict resolution skills and ability to foster teamwork."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Tell me about a time you had to pivot your marketing strategy. What prompted the change, and what was the outcome?",
+      "model_answer": "During a product launch, we received unexpected feedback indicating that our target audience was not responding as anticipated. I quickly gathered the team to analyze the feedback and decided to pivot our strategy to focus on social media marketing instead of traditional advertising. This change led to a successful campaign that not only met but exceeded our sales targets by 40% within the first month.",
+      "what_they_look_for": "Adaptability and strategic thinking in response to challenges."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Can you provide an example of a successful marketing project you led? What was your role, and what were the results?",
+      "model_answer": "I led a cross-functional team to launch a new product line. My role involved coordinating between product development and marketing, creating the marketing plan, and overseeing the execution. The campaign resulted in a 50% increase in sales compared to projections, and we received positive feedback from customers, which reinforced our brand's reputation in the market.",
+      "what_they_look_for": "Leadership skills and ability to drive successful projects."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What motivates you to work in marketing, and why do you want to join our company?",
+      "model_answer": "I am passionate about understanding consumer behavior and crafting strategies that resonate with audiences. Your company's commitment to innovation and sustainability aligns with my values, and I am excited about the opportunity to contribute to a team that prioritizes impactful marketing solutions.",
+      "what_they_look_for": "Alignment of personal values with the company's mission and motivation for the role."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What are your salary expectations for this role?",
+      "model_answer": "Based on my research and the industry standards for a Marketing Manager with my experience, I am looking for a salary in the range of $80,000 to $100,000. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the company.",
+      "what_they_look_for": "Realistic salary expectations and willingness to negotiate."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "How do you ensure that your marketing strategies align with the company's overall goals and culture?",
+      "model_answer": "I start by thoroughly understanding the company's mission, vision, and values. I regularly communicate with leadership to ensure alignment and gather feedback. For example, in my last role, I developed a marketing strategy that directly supported our goal of increasing market share by 20%, which involved collaborative efforts across departments to ensure consistency in messaging and branding.",
+      "what_they_look_for": "Understanding of the importance of alignment between marketing and company culture."
+    }
+  ],
+  "prep_checklist": [
+    "Research the company’s recent marketing campaigns and their performance.",
+    "Prepare specific examples of past marketing projects and their outcomes.",
+    "Familiarize yourself with the marketing tools and software mentioned in the job description.",
+    "Practice STAR responses for behavioral questions.",
+    "Review common pricing strategies and be ready to discuss them.",
+    "Understand the company's mission and values to align your answers accordingly.",
+    "Prepare thoughtful questions to ask the interviewer about the team and company culture."
+  ]
+}

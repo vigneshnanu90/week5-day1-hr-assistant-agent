@@ -1,0 +1,91 @@
+{
+  "code": "43-6011.00",
+  "title": "Executive Secretaries and Executive Administrative Assistants",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you describe your experience with scheduling and managing executive calendars? What tools do you use?",
+      "model_answer": "In my previous role, I managed the calendars of two senior executives using Microsoft Outlook. I prioritized their appointments based on urgency and importance, ensuring no conflicts arose. I also utilized scheduling tools like Doodle to coordinate meetings with multiple participants, which streamlined the process significantly. This experience taught me the importance of clear communication and proactive planning in managing busy schedules.",
+      "what_they_look_for": "The candidate's familiarity with scheduling tools and their ability to manage competing priorities."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "How do you handle confidential information and ensure data security in your role?",
+      "model_answer": "I take confidentiality very seriously. In my last position, I implemented a system for securely storing sensitive documents, using password protection and restricted access on shared drives. Additionally, I trained my team on best practices for handling confidential information, such as not discussing sensitive matters in public spaces. This approach not only protected our data but also fostered a culture of trust within the organization.",
+      "what_they_look_for": "Understanding of data security protocols and commitment to confidentiality."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What experience do you have with preparing reports and presentations for executives?",
+      "model_answer": "I have extensive experience preparing reports and presentations using Microsoft PowerPoint and Excel. For instance, I regularly compiled quarterly performance reports, analyzing data trends and summarizing key points for executive review. I ensured that my presentations were visually engaging and easy to understand, which helped executives make informed decisions during meetings.",
+      "what_they_look_for": "Ability to present data effectively and experience with relevant software."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "Which software tools are you most proficient in, and how have they helped you in your administrative tasks?",
+      "model_answer": "I am proficient in Microsoft Office Suite, particularly Word, Excel, and Outlook. For example, I use Excel for budgeting and tracking expenses, which has improved my efficiency in financial reporting. Additionally, I leverage Word for creating professional documents and Outlook for managing communications and scheduling, which keeps my workflow organized and streamlined.",
+      "what_they_look_for": "Technical skills and how they apply to the role."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Describe a time when you had to coordinate a large event or meeting. What steps did you take?",
+      "model_answer": "I was responsible for organizing an annual company retreat for over 100 employees. I started by creating a detailed project plan that included timelines, budgets, and responsibilities. I coordinated with vendors for catering, transportation, and venue setup, ensuring everything was on track. On the day of the event, I managed logistics and addressed any issues that arose, resulting in a successful retreat that received positive feedback from attendees.",
+      "what_they_look_for": "Project management skills and ability to handle logistics."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time you faced a challenging situation with a colleague. How did you resolve it?",
+      "model_answer": "In a previous role, I had a colleague who was consistently late with their reports, which affected my ability to prepare for meetings. I scheduled a one-on-one conversation to discuss the issue, expressing my concerns and asking if there were any obstacles they were facing. It turned out they were overwhelmed with their workload. We collaborated to adjust deadlines and prioritize tasks, which improved our workflow and strengthened our working relationship.",
+      "what_they_look_for": "Conflict resolution skills and ability to communicate effectively."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Describe a situation where you had to manage multiple priorities. How did you ensure everything was completed on time?",
+      "model_answer": "Once, I had to prepare for a board meeting while also organizing a team event. I started by listing all tasks and deadlines, then prioritized them based on urgency. I delegated some responsibilities to my team members, ensuring they understood their roles. By maintaining open communication and regularly checking in on progress, I successfully completed both projects on time, receiving commendations from my supervisor for my organizational skills.",
+      "what_they_look_for": "Time management and prioritization abilities."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Can you give an example of how you improved a process in your previous job?",
+      "model_answer": "In my last position, I noticed that our document filing system was inefficient, leading to delays in retrieving important files. I proposed implementing a digital filing system using SharePoint, which allowed for better organization and easier access. After training the team on the new system, we reduced file retrieval time by 50%, which significantly improved our overall productivity.",
+      "what_they_look_for": "Initiative and ability to drive process improvements."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work in an executive support role?",
+      "model_answer": "I am motivated by the opportunity to support executives in achieving their goals and contributing to the overall success of the organization. I enjoy being the backbone of the team, ensuring everything runs smoothly. The dynamic nature of the role keeps me engaged, and I find satisfaction in solving problems and improving processes.",
+      "what_they_look_for": "Understanding of personal motivation and alignment with the role."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this position?",
+      "model_answer": "Based on my research and industry standards for similar roles, I believe a salary range of $60,000 to $70,000 is appropriate, considering my experience and skills. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the company.",
+      "what_they_look_for": "Realistic salary expectations and openness to negotiation."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "How do you ensure you fit into a company's culture?",
+      "model_answer": "I believe that understanding a company's culture is essential for success. I make it a point to research the organization’s values and mission before interviews. During my previous role, I actively participated in team-building activities and sought feedback from colleagues to ensure I was aligning with the company culture. I value collaboration and open communication, which I believe are key components of a positive workplace culture.",
+      "what_they_look_for": "Cultural fit and proactive approach to integration."
+    }
+  ],
+  "prep_checklist": [
+    "Research the company’s culture and values to align your answers accordingly.",
+    "Practice your responses to behavioral questions using the STAR method.",
+    "Familiarize yourself with the latest tools and software relevant to the role.",
+    "Prepare examples of past experiences that demonstrate your skills and achievements.",
+    "Review common salary ranges for the position and be ready to discuss your expectations."
+  ]
+}

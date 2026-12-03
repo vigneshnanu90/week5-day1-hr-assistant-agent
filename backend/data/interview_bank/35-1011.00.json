@@ -1,0 +1,91 @@
+{
+  "code": "35-1011.00",
+  "title": "Chefs and Head Cooks",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "How do you determine the pricing for menu items?",
+      "model_answer": "To determine pricing for menu items, I analyze the cost of ingredients, labor, and overhead. I first calculate the total cost of each recipe, including seasonal ingredient prices. Then, I add a markup percentage based on the restaurant's pricing strategy and market standards. This ensures that we cover costs while remaining competitive.",
+      "what_they_look_for": "Understanding of cost analysis and pricing strategies."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Can you describe your experience with menu planning and how you incorporate seasonal ingredients?",
+      "model_answer": "In my previous role, I led the menu planning process by researching seasonal ingredients and collaborating with local suppliers. I created a rotating menu that highlighted fresh produce, which not only reduced costs but also enhanced the dining experience. This approach increased customer satisfaction and boosted sales during peak seasons.",
+      "what_they_look_for": "Ability to plan menus effectively and use seasonal ingredients."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What techniques do you use to ensure food quality and safety in the kitchen?",
+      "model_answer": "I implement strict food safety protocols, including regular temperature checks and proper storage practices. I also conduct routine inspections of food products and equipment to ensure compliance with health standards. Training staff on these protocols is crucial to maintaining a safe and high-quality kitchen environment.",
+      "what_they_look_for": "Knowledge of food safety standards and quality control."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What kitchen equipment are you most familiar with, and how do you maintain it?",
+      "model_answer": "I am most familiar with commercial ovens, mixers, and food processors. I ensure proper maintenance by scheduling regular cleaning and servicing. For instance, I check the calibration of ovens weekly and perform daily cleaning to prevent buildup, which helps maintain efficiency and prolongs equipment life.",
+      "what_they_look_for": "Familiarity with kitchen equipment and maintenance practices."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Describe a time when you had to create a new dish under a tight deadline. How did you handle it?",
+      "model_answer": "Once, I was asked to create a new signature dish for a special event with only a few hours' notice. I quickly brainstormed ideas based on available ingredients and drew inspiration from regional cuisines. I executed the dish efficiently, ensuring it met our quality standards. The dish was well-received and became a staple on our menu.",
+      "what_they_look_for": "Creativity under pressure and ability to deliver quality."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time when you had to resolve a conflict within your kitchen staff. What was the situation and outcome?",
+      "model_answer": "In a previous role, two cooks had a disagreement about the preparation method for a dish. I facilitated a meeting where each could express their views. I encouraged them to collaborate and find a compromise that incorporated both techniques. This not only resolved the conflict but also improved teamwork, leading to a more cohesive kitchen environment.",
+      "what_they_look_for": "Conflict resolution skills and leadership."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a situation where you had to adapt to a sudden change in customer preferences. How did you respond?",
+      "model_answer": "When a trend shifted towards plant-based diets, I quickly adapted our menu to include more vegetarian and vegan options. I researched popular plant-based ingredients and developed new recipes. This not only met customer demand but also attracted a new clientele, increasing our overall sales.",
+      "what_they_look_for": "Flexibility and responsiveness to market trends."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Can you provide an example of a time when you had to manage a high-pressure situation in the kitchen? What did you do?",
+      "model_answer": "During a busy holiday service, our main oven broke down. I quickly assessed the situation and delegated tasks to my team to ensure we could still serve our customers. We used alternative cooking methods and communicated transparently with guests about delays. The team worked efficiently, and we received positive feedback despite the challenges.",
+      "what_they_look_for": "Ability to manage stress and lead a team under pressure."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work as a chef, and what are your long-term career goals?",
+      "model_answer": "I am motivated by my passion for creating memorable dining experiences and the joy of experimenting with flavors. My long-term goal is to open my own restaurant, where I can showcase my culinary vision and focus on sustainability in sourcing ingredients.",
+      "what_they_look_for": "Passion for the role and clear career aspirations."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "How do you handle feedback from customers or management regarding your dishes?",
+      "model_answer": "I view feedback as an opportunity for growth. When I receive constructive criticism, I take the time to analyze it and see how I can improve. For example, after receiving feedback on a dish's seasoning, I adjusted the recipe and sought further opinions, which resulted in a more balanced flavor profile that customers loved.",
+      "what_they_look_for": "Receptiveness to feedback and commitment to improvement."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What do you believe is the most important aspect of kitchen culture, and how do you contribute to it?",
+      "model_answer": "I believe that communication is the most important aspect of kitchen culture. I foster an open environment where team members feel comfortable sharing ideas and concerns. I also lead by example, maintaining a positive attitude and encouraging collaboration, which helps create a supportive and efficient kitchen atmosphere.",
+      "what_they_look_for": "Understanding of kitchen culture and teamwork."
+    }
+  ],
+  "prep_checklist": [
+    "Review common cooking techniques and their applications.",
+    "Practice pricing menu items using sample recipes.",
+    "Familiarize yourself with food safety regulations and best practices.",
+    "Prepare examples of past experiences that demonstrate your leadership and conflict resolution skills.",
+    "Research current culinary trends and how they might affect menu planning."
+  ]
+}

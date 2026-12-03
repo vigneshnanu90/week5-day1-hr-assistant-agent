@@ -1,0 +1,91 @@
+{
+  "code": "41-4011.00",
+  "title": "Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you explain how you would assess a customer's needs for a technical product?",
+      "model_answer": "When assessing a customer's needs, I first engage them in a conversation to understand their specific challenges and requirements. I ask targeted questions about their current processes and what improvements they seek. Then, I analyze the technical specifications of our products to determine which features align best with their needs. Finally, I present tailored solutions that highlight how our products can enhance their operations, ensuring I address any concerns they may have about implementation or compatibility.",
+      "what_they_look_for": "The interviewer is assessing the candidate's ability to understand customer needs and their approach to providing tailored solutions."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "What strategies do you use to stay updated on industry trends and technical product knowledge?",
+      "model_answer": "I subscribe to industry publications and follow key influencers on social media to stay informed about the latest trends and innovations. Additionally, I attend trade shows and webinars to network with other professionals and gain insights into emerging technologies. I also participate in training sessions offered by my company to deepen my understanding of our product line and its applications in various industries.",
+      "what_they_look_for": "The interviewer is looking for a proactive approach to continuous learning and industry engagement."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Describe your experience with CRM software and how you use it to manage customer relationships.",
+      "model_answer": "I have extensive experience using Salesforce as my primary CRM tool. I utilize it to track customer interactions, manage leads, and analyze sales data. By maintaining detailed records of customer preferences and past communications, I can personalize my follow-ups and ensure timely responses to inquiries. This systematic approach has helped me build stronger relationships and increase customer satisfaction.",
+      "what_they_look_for": "The interviewer is assessing familiarity with CRM systems and the ability to leverage technology for relationship management."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What technical products have you sold in the past, and what was your approach to selling them?",
+      "model_answer": "In my previous role, I sold laboratory equipment and scientific instruments. My approach involved first understanding the specific needs of the laboratory, whether it was for efficiency, accuracy, or compliance. I would then demonstrate how our products met those needs through product demonstrations and case studies. I focused on building trust by providing thorough answers to technical questions and offering post-sale support.",
+      "what_they_look_for": "The interviewer is looking for relevant product knowledge and sales techniques."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "How do you handle objections from customers regarding technical specifications or pricing?",
+      "model_answer": "When faced with objections, I first listen carefully to the customer's concerns to fully understand their perspective. I then address each objection by providing clear, factual information about the technical specifications and the value our product brings. For pricing concerns, I emphasize the long-term savings and ROI that justify the initial investment. If necessary, I explore flexible pricing options or discounts to find a solution that works for both parties.",
+      "what_they_look_for": "The interviewer is assessing negotiation skills and the ability to handle objections effectively."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time when you exceeded a sales target. What strategies did you use?",
+      "model_answer": "In my last position, I was tasked with increasing sales by 20% in a quarter. I analyzed our previous sales data to identify high-potential clients and focused my efforts on them. I implemented a targeted outreach campaign, offering personalized consultations and tailored product demonstrations. As a result, I exceeded the target by 30%, significantly boosting our revenue for that quarter.",
+      "what_they_look_for": "The interviewer is looking for evidence of goal achievement and effective sales strategies."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a situation where you had to work closely with a team to achieve a sales goal. What was your role?",
+      "model_answer": "In a recent project, our team was tasked with launching a new product line. I took the initiative to coordinate between the marketing and sales teams to ensure we had a unified strategy. I organized weekly meetings to track progress and share insights. My role involved providing feedback from customer interactions that helped refine our marketing materials. The collaboration led to a successful launch, exceeding our initial sales projections by 25% in the first month.",
+      "what_they_look_for": "The interviewer is assessing teamwork, leadership, and collaboration skills."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Can you give an example of a challenging negotiation you faced and how you handled it?",
+      "model_answer": "I once negotiated a contract with a large client who was hesitant about our pricing. They had received lower quotes from competitors, so I prepared by gathering data on our product's superior features and long-term cost benefits. During the negotiation, I listened to their concerns and presented a detailed comparison that highlighted our value proposition. Ultimately, I was able to secure the deal by offering a slight discount while emphasizing the quality and support we provide, which led to a long-term partnership.",
+      "what_they_look_for": "The interviewer is looking for negotiation skills and the ability to handle difficult conversations."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work in sales, particularly in the technical and scientific field?",
+      "model_answer": "I am motivated by the challenge of understanding complex technical products and translating that knowledge into solutions that help customers succeed. I find it rewarding to build relationships and see how our products can positively impact their operations. Additionally, the dynamic nature of the technical sales environment keeps me engaged and constantly learning, which I thrive on.",
+      "what_they_look_for": "The interviewer is assessing motivation and passion for the role."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this position?",
+      "model_answer": "Based on my research and understanding of the industry standards for this role, along with my experience and skills, I believe a salary range of $70,000 to $80,000 is appropriate. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the company.",
+      "what_they_look_for": "The interviewer is assessing the candidate's understanding of their worth and negotiation skills."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "How do you see yourself fitting into our company culture?",
+      "model_answer": "I believe my values align closely with your company's focus on innovation and customer satisfaction. I thrive in collaborative environments and appreciate a culture that encourages continuous learning and development. I am excited about the opportunity to contribute to a team that values integrity and excellence, and I am eager to bring my technical expertise to help drive success.",
+      "what_they_look_for": "The interviewer is assessing cultural fit and alignment with company values."
+    }
+  ],
+  "prep_checklist": [
+    "Research the company and its products thoroughly, focusing on recent developments.",
+    "Review technical specifications of products you will be selling and understand their applications.",
+    "Practice your responses to the STAR behavioral questions to articulate your experiences clearly.",
+    "Familiarize yourself with common CRM tools and sales software relevant to the role.",
+    "Prepare questions to ask the interviewer about company culture and team dynamics."
+  ]
+}

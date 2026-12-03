@@ -1,0 +1,91 @@
+{
+  "code": "15-2051.01",
+  "title": "Business Intelligence Analysts",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you explain how you would use SQL to extract data from a database for analysis?",
+      "model_answer": "In my previous role, I often used SQL to extract data for various reports. For instance, I would write a query to select specific fields from a table, using JOINs to combine data from related tables. I would also use WHERE clauses to filter the data based on certain criteria, ensuring that I only retrieved the relevant information needed for analysis. This approach allowed me to efficiently gather data for my reports and dashboards.",
+      "what_they_look_for": "Understanding of SQL and ability to manipulate data."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Describe your experience with data visualization tools like Tableau or Power BI. How do you decide which visualizations to use?",
+      "model_answer": "I have extensive experience using Tableau for data visualization. When deciding on visualizations, I first consider the audience and the story I want to tell with the data. For example, if I need to show trends over time, I would use line charts. If I want to compare categories, bar charts are more effective. I also ensure that the visualizations are clear and not cluttered, focusing on key insights that drive decision-making.",
+      "what_they_look_for": "Experience with data visualization and ability to communicate insights."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What methods do you use to ensure the accuracy of your data analysis?",
+      "model_answer": "To ensure accuracy, I follow a systematic approach. First, I validate the data sources to confirm they are reliable. Then, I perform data cleaning to remove duplicates and correct errors. I also cross-verify findings with different datasets or through peer reviews. Finally, I document my methodology so that others can replicate my analysis, which adds an extra layer of accountability.",
+      "what_they_look_for": "Attention to detail and understanding of data validation processes."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What is your experience with using Excel for data analysis?",
+      "model_answer": "I have used Excel extensively for data analysis, including functions like VLOOKUP, pivot tables, and conditional formatting. For example, I often create pivot tables to summarize large datasets, which helps in quickly identifying trends and patterns. I also use charts and graphs in Excel to visualize data, making it easier to present findings to stakeholders.",
+      "what_they_look_for": "Proficiency in Excel and practical experience with data analysis."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Can you explain a complex data analysis project you worked on and the tools you used?",
+      "model_answer": "In a recent project, I analyzed customer behavior data to identify churn patterns. I used Python for data cleaning and manipulation, leveraging libraries like Pandas and NumPy. After processing the data, I employed machine learning algorithms to predict churn. I visualized the results using Power BI, which helped the marketing team develop targeted retention strategies. The project ultimately led to a 15% reduction in churn rates.",
+      "what_they_look_for": "Ability to handle complex data projects and familiarity with analytical tools."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a time when you had to present complex data findings to a non-technical audience. How did you ensure they understood?",
+      "model_answer": "In my previous job, I presented a complex analysis of sales data to the marketing team, who had limited technical knowledge. To ensure understanding, I focused on storytelling, using simple language and relatable examples. I created visual aids, like charts and graphs, to illustrate key points. After the presentation, I encouraged questions and provided a summary handout, which helped clarify any remaining doubts. The feedback was positive, and the team was able to implement my recommendations effectively.",
+      "what_they_look_for": "Communication skills and ability to simplify complex information."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Tell me about a time when you faced a significant challenge in a project. What was the situation, and how did you overcome it?",
+      "model_answer": "During a project to analyze market trends, I discovered that the data I was relying on was incomplete, which jeopardized the entire analysis. I quickly assessed the situation and communicated the issue to my team. We brainstormed alternative data sources and I took the lead in reaching out to external vendors for additional data. By adapting our approach and collaborating closely, we were able to complete the analysis on time, and it provided valuable insights that influenced our market strategy.",
+      "what_they_look_for": "Problem-solving skills and ability to work under pressure."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Can you give an example of how you worked effectively within a team? What role did you play?",
+      "model_answer": "In a recent project, I was part of a cross-functional team tasked with improving our reporting processes. I took on the role of data analyst, collaborating closely with team members from IT and marketing. I facilitated meetings to gather requirements and ensured everyone was aligned on our goals. By actively listening to their input and sharing my insights, we developed a streamlined reporting system that reduced report generation time by 30%.",
+      "what_they_look_for": "Teamwork and collaboration skills."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work as a Business Intelligence Analyst?",
+      "model_answer": "I am motivated by the challenge of transforming raw data into actionable insights. I find it rewarding to analyze complex datasets and uncover trends that can drive business decisions. Additionally, I enjoy collaborating with different teams to help them understand the data and make informed choices. This role allows me to combine my analytical skills with my passion for problem-solving, which keeps me engaged and motivated.",
+      "what_they_look_for": "Understanding of personal motivation and passion for the role."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this role?",
+      "model_answer": "Based on my research and understanding of the industry standards for Business Intelligence Analysts with my level of experience, I believe a salary range of $80,000 to $95,000 would be appropriate. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the company.",
+      "what_they_look_for": "Realistic salary expectations and willingness to negotiate."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "How do you see yourself contributing to our company culture?",
+      "model_answer": "I believe in fostering a collaborative and inclusive work environment. I plan to contribute by actively participating in team discussions and sharing my insights while also encouraging others to voice their ideas. I value continuous learning and would love to initiate knowledge-sharing sessions where team members can present their projects or findings. This not only enhances team cohesion but also promotes a culture of growth and innovation.",
+      "what_they_look_for": "Cultural fit and alignment with company values."
+    }
+  ],
+  "prep_checklist": [
+    "Review SQL and data manipulation techniques.",
+    "Practice using Tableau or Power BI to create visualizations.",
+    "Gather examples of past projects to illustrate your experience.",
+    "Prepare to discuss your approach to data accuracy and validation.",
+    "Research the company culture and values to align your answers."
+  ]
+}

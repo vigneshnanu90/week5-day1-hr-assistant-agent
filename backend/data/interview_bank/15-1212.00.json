@@ -1,0 +1,91 @@
+{
+  "code": "15-1212.00",
+  "title": "Information Security Analysts",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you explain the difference between symmetric and asymmetric encryption?",
+      "model_answer": "Symmetric encryption uses the same key for both encryption and decryption, making it faster and more efficient for large data sets. However, the challenge lies in securely sharing the key. Asymmetric encryption, on the other hand, uses a pair of keys: a public key for encryption and a private key for decryption. This method enhances security since the private key never needs to be shared, but it is generally slower and more resource-intensive than symmetric encryption.",
+      "what_they_look_for": "Understanding of encryption methods and their applications."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "How would you conduct a risk assessment for a new application being deployed in the cloud?",
+      "model_answer": "I would start by identifying the assets involved, such as data, applications, and infrastructure. Next, I would evaluate potential threats and vulnerabilities using frameworks like NIST or ISO 27001. After that, I would assess the impact and likelihood of each risk, prioritizing them based on their severity. Finally, I would propose mitigation strategies, such as implementing encryption, access controls, and regular security audits, and document the entire process for compliance and future reference.",
+      "what_they_look_for": "Ability to perform risk assessments and propose mitigation strategies."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What tools do you use for monitoring network security, and how do you respond to incidents?",
+      "model_answer": "I primarily use tools like Splunk for log management and analysis, and Tenable Nessus for vulnerability scanning. When an incident occurs, I first analyze the logs to understand the nature and scope of the breach. I then isolate affected systems to prevent further damage, followed by a thorough investigation to identify the root cause. After resolving the incident, I document the findings and update our security policies to prevent future occurrences.",
+      "what_they_look_for": "Familiarity with security tools and incident response processes."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What is a firewall, and how does it function in a network security context?",
+      "model_answer": "A firewall is a security device that monitors and controls incoming and outgoing network traffic based on predetermined security rules. It acts as a barrier between trusted internal networks and untrusted external networks, filtering traffic to prevent unauthorized access and attacks. Firewalls can be hardware-based, software-based, or a combination of both, and they help protect sensitive data by blocking malicious traffic.",
+      "what_they_look_for": "Basic understanding of firewalls and their role in network security."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Describe your experience with the MITRE ATT&CK framework and how you have applied it in your work.",
+      "model_answer": "I have utilized the MITRE ATT&CK framework to map out potential attack vectors during threat modeling sessions. By categorizing tactics and techniques used by adversaries, I can better understand our vulnerabilities and prioritize our defense strategies. For instance, I recently conducted a red team exercise where we simulated an attack using techniques from the framework, which helped us identify gaps in our detection capabilities and improve our incident response plan.",
+      "what_they_look_for": "Experience with threat modeling and practical application of security frameworks."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time when you had to explain a complex security issue to a non-technical audience. How did you ensure they understood?",
+      "model_answer": "In my previous role, I had to present a security breach incident to the management team, most of whom were not technical. I focused on simplifying the technical jargon and used analogies to explain the concepts. For example, I compared our network security to a house with doors and windows, explaining how the breach was like leaving a window open. I also provided visual aids to illustrate the impact and our response plan. The management team appreciated the clarity and was able to make informed decisions based on my presentation.",
+      "what_they_look_for": "Communication skills and ability to convey complex information simply."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Describe a situation where you identified a significant security risk. What steps did you take to address it?",
+      "model_answer": "At my last job, I discovered a vulnerability in our web application that could allow unauthorized access to sensitive data. I immediately reported it to my manager and conducted a risk assessment to evaluate the potential impact. I then collaborated with the development team to implement a patch and conducted thorough testing to ensure the fix was effective. Afterward, I updated our security protocols and provided training to the team on secure coding practices to prevent similar issues in the future. This proactive approach significantly reduced our risk exposure.",
+      "what_they_look_for": "Problem-solving skills and initiative in addressing security risks."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Can you give an example of how you handled a disagreement with a colleague regarding security policies?",
+      "model_answer": "In a previous role, I had a disagreement with a colleague about the necessity of implementing multi-factor authentication (MFA) for our internal systems. They felt it would hinder productivity. I arranged a meeting to discuss our perspectives and presented data on the risks associated with not using MFA, including recent breaches in similar organizations. By focusing on the potential consequences and emphasizing the importance of security, I was able to persuade them to support the implementation, which ultimately enhanced our security posture.",
+      "what_they_look_for": "Conflict resolution skills and ability to advocate for security measures."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work in information security?",
+      "model_answer": "I am motivated by the challenge of protecting sensitive information and the ever-evolving nature of cyber threats. I find it rewarding to stay ahead of potential risks and to contribute to creating a secure environment for users. Additionally, I enjoy the opportunity to continuously learn and adapt my skills in this dynamic field, which keeps my work engaging and fulfilling.",
+      "what_they_look_for": "Passion for the field and alignment with the company's mission."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this role?",
+      "model_answer": "Based on my research and understanding of the market, along with my experience and skills, I am looking for a salary in the range of $80,000 to $100,000. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the company.",
+      "what_they_look_for": "Realistic salary expectations and openness to negotiation."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "How do you ensure you stay updated with the latest trends and developments in information security?",
+      "model_answer": "I regularly attend industry conferences and webinars, subscribe to leading cybersecurity journals, and participate in online forums and communities. Additionally, I pursue relevant certifications and training courses to enhance my knowledge and skills. This commitment to continuous learning helps me stay informed about emerging threats and best practices in the field, which I can then apply in my work.",
+      "what_they_look_for": "Commitment to professional development and staying current in the field."
+    }
+  ],
+  "prep_checklist": [
+    "Research the company and its security practices thoroughly.",
+    "Review key information security concepts and frameworks relevant to the role.",
+    "Practice answering behavioral questions using the STAR method.",
+    "Prepare examples of past experiences that demonstrate your skills and achievements.",
+    "Familiarize yourself with common security tools and technologies mentioned in the job description."
+  ]
+}

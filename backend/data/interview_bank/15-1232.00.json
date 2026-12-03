@@ -1,0 +1,93 @@
+{
+  "code": "15-1232.00",
+  "title": "Computer User Support Specialists",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What steps would you take to troubleshoot a computer that won't boot up?",
+      "model_answer": "First, I would check if the computer is plugged in and if the power outlet is functioning. Next, I would listen for any beeping sounds that could indicate hardware issues. If the computer still doesn't boot, I would attempt to boot in safe mode to diagnose software issues. If that fails, I would check the hardware components, such as RAM and hard drive connections, to ensure they are properly seated.",
+      "what_they_look_for": "The interviewer is assessing your troubleshooting methodology and technical knowledge."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you explain the difference between a router and a switch?",
+      "model_answer": "A router connects multiple networks and directs data packets between them, while a switch connects devices within the same network and forwards data to the correct device based on MAC addresses. Routers operate at the network layer, while switches operate at the data link layer of the OSI model.",
+      "what_they_look_for": "The interviewer is looking for your understanding of networking concepts and your ability to explain technical terms."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "How would you handle a situation where a user cannot access their email?",
+      "model_answer": "I would start by confirming the user's internet connection and checking if other applications are working. Then, I would verify their email account settings, including the server settings and credentials. If everything seems correct, I would check the email service status for any outages. If the issue persists, I would escalate it to the email service provider if necessary.",
+      "what_they_look_for": "The interviewer wants to see your problem-solving skills and your approach to user support."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Describe your experience with remote desktop support tools. Which tools have you used?",
+      "model_answer": "I have extensive experience using remote desktop support tools such as TeamViewer, AnyDesk, and Microsoft Remote Desktop. These tools allow me to access users' computers remotely to diagnose and resolve issues quickly. For instance, I once used TeamViewer to assist a user with a software installation issue, which saved them a lot of time compared to an in-person visit.",
+      "what_they_look_for": "The interviewer is assessing your familiarity with remote support technologies and your ability to assist users effectively."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "What is Active Directory, and how have you used it in your previous roles?",
+      "model_answer": "Active Directory is a directory service developed by Microsoft for Windows domain networks. It is used for managing permissions and access to networked resources. In my previous role, I utilized Active Directory to manage user accounts, set up group policies, and ensure secure access to shared resources. I also performed regular audits to maintain security compliance.",
+      "what_they_look_for": "The interviewer is looking for your technical expertise and experience with user management systems."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "easy",
+      "question": "Tell me about a time you had to explain a technical issue to a non-technical user. How did you approach it?",
+      "model_answer": "In my previous job, a user was confused about why their computer was running slowly. I scheduled a one-on-one meeting and used simple language to explain the concept of background processes and how they affect performance. I also provided visual aids and offered tips on how to manage these processes. The user appreciated my patience and left feeling more informed and empowered to manage their computer better.",
+      "what_they_look_for": "The interviewer is assessing your communication skills and ability to simplify complex information."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a situation where you had to deal with a difficult customer. What was the outcome?",
+      "model_answer": "Once, I assisted a customer who was frustrated because their issue had not been resolved after multiple calls. I listened actively to their concerns, empathized with their situation, and assured them I would take ownership of the problem. I escalated the issue to a senior technician and followed up with the customer regularly until it was resolved. They appreciated my dedication and even sent a thank-you email to my supervisor.",
+      "what_they_look_for": "The interviewer wants to see your conflict resolution skills and customer service orientation."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Can you give an example of a time you improved a process in your previous role?",
+      "model_answer": "In my last position, I noticed that our ticket resolution time was longer than industry standards. I initiated a review of our ticketing system and proposed a categorization method that prioritized urgent issues. After implementing this change, we reduced our average resolution time by 30%, which significantly improved user satisfaction and team efficiency.",
+      "what_they_look_for": "The interviewer is looking for your initiative and ability to drive improvements."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work in IT support?",
+      "model_answer": "I am motivated by the opportunity to help people solve their technical problems and improve their productivity. I find it rewarding to turn a frustrated user into a satisfied one by providing effective solutions. Additionally, I enjoy the continuous learning aspect of IT, as technology is always evolving, and I like to stay updated with the latest trends and tools.",
+      "what_they_look_for": "The interviewer is assessing your passion for the role and alignment with the company's mission."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this role?",
+      "model_answer": "Based on my research and understanding of the market for Computer User Support Specialists in this area, I believe a salary range of $50,000 to $60,000 is appropriate, considering my experience and skills. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the company.",
+      "what_they_look_for": "The interviewer wants to gauge your understanding of your worth and negotiation skills."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "How do you handle stress and pressure in a fast-paced work environment?",
+      "model_answer": "I handle stress by staying organized and prioritizing my tasks. I use tools like task lists and calendar reminders to keep track of deadlines and responsibilities. When under pressure, I take a moment to breathe and refocus before tackling the most urgent issues. I also believe in maintaining open communication with my team to ensure we support each other during busy times.",
+      "what_they_look_for": "The interviewer is assessing your coping strategies and ability to work effectively under pressure."
+    }
+  ],
+  "prep_checklist": [
+    "Review common troubleshooting steps for hardware and software issues.",
+    "Familiarize yourself with remote desktop support tools and their functionalities.",
+    "Practice explaining technical concepts in simple terms for non-technical users.",
+    "Research the company culture and values to align your answers with their mission.",
+    "Prepare examples of past experiences using the STAR method for behavioral questions.",
+    "Understand the salary range for the role in your area to negotiate effectively.",
+    "Review the latest trends in IT support and common software used in the industry."
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "code": "17-2141.00",
+  "title": "Mechanical Engineers",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you explain the process of conducting a feasibility study for a new mechanical design?",
+      "model_answer": "In my previous role, I conducted a feasibility study for a new robotic arm design. I started by defining the project scope and objectives, then researched existing technologies and materials. I used CAD software to create initial models and simulations, which helped assess the design's viability. After analyzing costs and potential manufacturing challenges, I presented my findings to the team, which ultimately led to a successful prototype development.",
+      "what_they_look_for": "The interviewer is assessing your understanding of feasibility studies, analytical skills, and ability to apply engineering principles."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Describe your experience with CAD software and how you have used it in your projects.",
+      "model_answer": "I have extensive experience using SolidWorks and AutoCAD for various projects. For instance, I designed a heat exchanger using SolidWorks, where I created detailed 3D models and generated technical drawings for manufacturing. I also utilized simulation tools within the software to analyze stress and thermal performance, ensuring the design met all operational requirements before moving to production.",
+      "what_they_look_for": "The interviewer wants to evaluate your technical skills with CAD software and your ability to apply them in real-world scenarios."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What methods do you use to troubleshoot mechanical failures in equipment?",
+      "model_answer": "When troubleshooting mechanical failures, I first gather data on the symptoms and operational history of the equipment. I then perform a visual inspection and use diagnostic tools to identify potential issues. For example, in a recent project, I diagnosed a recurring failure in a pump by analyzing vibration data and found that misalignment was the root cause. I implemented corrective measures, which resolved the issue and improved overall efficiency.",
+      "what_they_look_for": "The interviewer is looking for your problem-solving skills, analytical thinking, and hands-on experience in troubleshooting."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What is the importance of materials selection in mechanical design?",
+      "model_answer": "Materials selection is crucial in mechanical design because it directly affects the performance, durability, and cost of the final product. For instance, choosing a lightweight material can enhance efficiency in applications like automotive design, while selecting a corrosion-resistant material is vital for equipment exposed to harsh environments. I always consider factors such as mechanical properties, cost, and availability during the selection process.",
+      "what_they_look_for": "The interviewer wants to assess your understanding of material properties and their impact on design."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you discuss a project where you had to collaborate with other engineers or teams?",
+      "model_answer": "In a recent project to develop a new HVAC system, I collaborated with electrical and civil engineers to ensure all components worked seamlessly together. We held regular meetings to discuss design challenges and share insights. My role involved integrating the mechanical design with the electrical controls, which required clear communication and teamwork to meet project deadlines and specifications.",
+      "what_they_look_for": "The interviewer is evaluating your teamwork skills and ability to collaborate across disciplines."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a time when you faced a significant challenge in a project. How did you handle it?",
+      "model_answer": "During a project to design a new product line, we faced unexpected delays due to supplier issues. I organized a meeting with the team to brainstorm solutions and we decided to source alternative materials. I also communicated regularly with stakeholders to manage expectations. As a result, we were able to adjust our timeline and still meet the launch date, which was crucial for our market strategy.",
+      "what_they_look_for": "The interviewer is looking for your problem-solving abilities, resilience, and communication skills."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Give an example of a time when you had to advocate for a design change. What was the outcome?",
+      "model_answer": "In a previous project, I identified a potential design flaw that could lead to safety issues. I gathered data and created a presentation to advocate for a design change. I presented my findings to the project team and management, highlighting the risks and benefits of the change. After thorough discussions, the team agreed to implement the modification, which ultimately improved the product's safety and performance.",
+      "what_they_look_for": "The interviewer wants to see your ability to advocate for quality and safety, as well as your communication and persuasion skills."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time you had to learn a new technology or tool quickly. How did you approach it?",
+      "model_answer": "When I was assigned to a project that required using PTC Creo, I had limited experience with the software. I dedicated time to online tutorials and sought advice from colleagues who were proficient in it. I practiced by working on smaller projects to build my confidence. Within a few weeks, I was able to contribute effectively to the project, and my newfound skills helped streamline our design process.",
+      "what_they_look_for": "The interviewer is assessing your adaptability, willingness to learn, and resourcefulness."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work in mechanical engineering?",
+      "model_answer": "I am motivated by the challenge of solving complex problems and the opportunity to create innovative solutions that improve people's lives. Mechanical engineering allows me to combine my passion for design and technology, and I find great satisfaction in seeing my designs come to life and make a tangible impact in various industries.",
+      "what_they_look_for": "The interviewer is looking for your passion for the field and alignment with the company's mission."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this role?",
+      "model_answer": "Based on my research and industry standards, I believe a salary range of $80,000 to $90,000 is appropriate for my experience and the responsibilities of this role. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the company.",
+      "what_they_look_for": "The interviewer wants to gauge your understanding of market rates and your negotiation skills."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "How do you ensure you fit into a company's culture?",
+      "model_answer": "I believe that understanding a company's values and mission is key to fitting into its culture. I make it a point to research the company’s culture before interviews and during onboarding. In my previous roles, I actively participated in team-building activities and contributed to a positive work environment. I value collaboration and open communication, which I believe align well with most company cultures.",
+      "what_they_look_for": "The interviewer is assessing your cultural fit and your proactive approach to integrating into the team."
+    }
+  ],
+  "prep_checklist": [
+    "Review key mechanical engineering principles and recent industry trends.",
+    "Practice using CAD software and familiarize yourself with any specific tools mentioned in the job description.",
+    "Prepare examples of past projects that highlight your technical skills and teamwork abilities.",
+    "Research the company’s culture and values to align your answers with their mission.",
+    "Prepare questions to ask the interviewer about the team dynamics and project expectations.",
+    "Review common behavioral interview techniques, focusing on the STAR method for structuring your answers.",
+    "Practice discussing your salary expectations based on market research."
+  ]
+}

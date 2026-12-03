@@ -1,0 +1,93 @@
+{
+  "code": "15-2051.00",
+  "title": "Data Scientists",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you explain the difference between supervised and unsupervised learning?",
+      "model_answer": "Supervised learning involves training a model on a labeled dataset, where the outcome is known, allowing the model to learn the relationship between input features and the target variable. In contrast, unsupervised learning deals with unlabeled data, where the model tries to identify patterns or groupings within the data without prior knowledge of outcomes. For example, clustering algorithms like K-means are used in unsupervised learning to group similar data points together.",
+      "what_they_look_for": "Understanding of machine learning concepts and ability to articulate differences."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "How do you handle missing data in a dataset?",
+      "model_answer": "I typically start by analyzing the extent and pattern of the missing data. Depending on the situation, I might use techniques like imputation, where I fill in missing values based on the mean, median, or mode of the available data. Alternatively, I might choose to drop rows or columns with excessive missing values if they don't contribute significantly to the analysis. It's crucial to document the approach taken to maintain transparency in the data processing steps.",
+      "what_they_look_for": "Problem-solving skills and knowledge of data preprocessing techniques."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What is feature engineering, and why is it important?",
+      "model_answer": "Feature engineering is the process of selecting, modifying, or creating new features from raw data to improve the performance of machine learning models. It's important because the right features can significantly enhance model accuracy and interpretability. For instance, creating interaction terms or polynomial features can help capture non-linear relationships that the model might otherwise miss.",
+      "what_they_look_for": "Understanding of the importance of features in model performance."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What programming languages are you proficient in for data analysis?",
+      "model_answer": "I am proficient in Python and R, which I use extensively for data manipulation, statistical analysis, and visualization. I also have experience with SQL for querying databases and can use tools like Pandas and NumPy in Python for data processing. Additionally, I'm familiar with libraries like Scikit-learn for machine learning tasks and Matplotlib for creating visualizations.",
+      "what_they_look_for": "Technical skills and familiarity with relevant programming languages and tools."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Can you describe a machine learning project you've worked on and the challenges you faced?",
+      "model_answer": "In a recent project, I developed a predictive model for customer churn using Python and Scikit-learn. One major challenge was dealing with imbalanced classes, as the number of churned customers was significantly lower than those who stayed. I addressed this by using techniques like SMOTE for oversampling the minority class and adjusting the model's threshold to improve recall without sacrificing precision. The final model achieved a 15% improvement in prediction accuracy compared to the baseline.",
+      "what_they_look_for": "Experience with real-world projects and ability to overcome challenges."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a time when you had to explain complex data findings to a non-technical audience. What was your approach?",
+      "model_answer": "In my previous role, I presented the results of a customer segmentation analysis to the marketing team. I focused on using clear visuals and avoided technical jargon. I created a dashboard using Power BI that highlighted key insights and actionable recommendations. By relating the data to their marketing strategies, I ensured they understood the implications of the findings, which led to the successful implementation of targeted campaigns.",
+      "what_they_look_for": "Communication skills and ability to tailor information to the audience."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time you had to work under a tight deadline. How did you manage your time?",
+      "model_answer": "During a critical project, I was tasked with delivering a comprehensive data analysis report within a week. I prioritized my tasks by breaking down the project into smaller milestones and setting daily goals. I also communicated with my team to delegate some tasks, ensuring we stayed on track. By focusing on high-impact analyses first and regularly reviewing our progress, we successfully met the deadline with a quality report.",
+      "what_they_look_for": "Time management skills and ability to work under pressure."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Can you provide an example of a time when your analysis led to a significant business decision?",
+      "model_answer": "In a previous role, I conducted an analysis of sales data that revealed a strong correlation between promotional campaigns and sales spikes. I presented my findings to the management team, suggesting a data-driven approach to future campaigns. As a result, the company adopted a more targeted marketing strategy, which increased sales by 20% in the following quarter. This experience reinforced the value of data-driven decision-making in business.",
+      "what_they_look_for": "Impact of analysis on business outcomes and ability to influence decisions."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work as a data scientist?",
+      "model_answer": "I am motivated by the challenge of transforming raw data into actionable insights that can drive business decisions. I enjoy the process of exploring data, uncovering patterns, and using statistical methods to solve complex problems. Additionally, the continuous learning aspect of data science, with its evolving technologies and methodologies, keeps me engaged and excited about my work.",
+      "what_they_look_for": "Passion for the field and understanding of personal motivations."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this role?",
+      "model_answer": "Based on my research and industry standards, I believe a salary in the range of $90,000 to $110,000 is appropriate for my experience and the skills I bring to this role. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the company.",
+      "what_they_look_for": "Realistic salary expectations and openness to negotiation."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "How do you see yourself fitting into our company culture?",
+      "model_answer": "I appreciate your company's commitment to innovation and collaboration, which aligns with my values. I thrive in environments where teamwork and knowledge sharing are encouraged. I believe my proactive approach to problem-solving and my enthusiasm for continuous learning would allow me to contribute positively to the team and help foster a culture of data-driven decision-making.",
+      "what_they_look_for": "Cultural fit and alignment with company values."
+    }
+  ],
+  "prep_checklist": [
+    "Review key machine learning concepts and algorithms.",
+    "Practice explaining technical concepts in simple terms.",
+    "Familiarize yourself with the company's projects and data-related challenges.",
+    "Prepare examples of past projects and their impact on business decisions.",
+    "Research current trends in data science and analytics tools.",
+    "Reflect on your motivations and career goals in data science.",
+    "Prepare questions to ask the interviewer about their data practices and team structure."
+  ]
+}

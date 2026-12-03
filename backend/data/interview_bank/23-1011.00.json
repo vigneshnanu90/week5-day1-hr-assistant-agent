@@ -1,0 +1,93 @@
+{
+  "code": "23-1011.00",
+  "title": "Lawyers",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you explain the process of drafting a legal contract? What key elements do you ensure are included?",
+      "model_answer": "When drafting a legal contract, I start by identifying the parties involved and clearly defining their roles. I ensure that the contract includes essential elements such as offer, acceptance, consideration, and mutual consent. I also pay close attention to the terms and conditions, including any contingencies and dispute resolution clauses. After drafting, I review the document thoroughly for clarity and legal compliance before presenting it to the clients for their input.",
+      "what_they_look_for": "Understanding of contract law and attention to detail."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Describe a complex legal issue you handled. What was your approach to resolving it?",
+      "model_answer": "I once handled a case involving a multi-million dollar breach of contract dispute. The complexity arose from the involvement of multiple jurisdictions and conflicting laws. I began by conducting extensive legal research to understand the applicable laws in each jurisdiction. I then coordinated with local counsel to ensure compliance and developed a comprehensive strategy that included negotiation and litigation options. Ultimately, we reached a favorable settlement that met our client's objectives, avoiding a lengthy trial.",
+      "what_they_look_for": "Analytical skills, problem-solving abilities, and legal knowledge."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What are the key differences between civil and criminal law?",
+      "model_answer": "Civil law deals with disputes between individuals or organizations, where the goal is usually compensation or restitution. Criminal law, on the other hand, involves actions that are offenses against the state or public, where the government prosecutes the offender. The burden of proof is higher in criminal cases, requiring 'beyond a reasonable doubt,' while civil cases require a 'preponderance of evidence.' Understanding these differences is crucial for advising clients correctly.",
+      "what_they_look_for": "Knowledge of legal principles and ability to communicate them clearly."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What legal research tools do you commonly use, and how do they assist you?",
+      "model_answer": "I frequently use Westlaw and LexisNexis for legal research. These platforms provide access to a vast database of case law, statutes, and legal journals, which are essential for building strong arguments and understanding precedents. I also utilize legal databases for drafting documents and ensuring compliance with current laws. These tools streamline my research process and enhance the quality of my legal work.",
+      "what_they_look_for": "Familiarity with legal research tools and their application."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "How do you approach negotiation in legal disputes? Can you provide an example?",
+      "model_answer": "In negotiations, I prioritize understanding the interests of both parties. For instance, in a recent settlement negotiation, I identified that the opposing party valued confidentiality highly. I proposed a settlement that included a non-disclosure agreement, which ultimately led to a successful resolution. My approach is to create win-win scenarios, ensuring that my client's interests are protected while also addressing the other party's concerns.",
+      "what_they_look_for": "Negotiation skills and strategic thinking."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time you had to deal with a difficult client. How did you handle the situation?",
+      "model_answer": "In a previous role, I had a client who was very anxious about their case and often questioned my decisions. I scheduled a meeting to discuss their concerns in detail, ensuring I listened actively to their worries. I explained the legal process step-by-step and reassured them about the strategies we were employing. By maintaining open communication, I was able to build trust, and the client became more cooperative and confident in my representation.",
+      "what_they_look_for": "Interpersonal skills, conflict resolution, and client management."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Describe a situation where you had to work under a tight deadline. What was the outcome?",
+      "model_answer": "I once had a case where we received a last-minute court order requiring a detailed brief within 48 hours. I quickly organized my team, delegating tasks based on each member's strengths. We worked collaboratively, and I ensured we maintained focus on the key issues. We submitted the brief on time, and the judge praised our thoroughness, which ultimately led to a favorable ruling for our client. This experience reinforced the importance of teamwork and effective time management under pressure.",
+      "what_they_look_for": "Ability to perform under pressure and teamwork."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Can you give an example of a time when you had to adapt your legal strategy? What prompted the change?",
+      "model_answer": "During a trial, new evidence emerged that contradicted our initial strategy. I quickly reassessed our position and consulted with my team to develop a new approach that incorporated the evidence while still supporting our case. We adjusted our arguments and presented a compelling narrative to the jury. This adaptability not only strengthened our case but also demonstrated our commitment to achieving the best outcome for our client.",
+      "what_they_look_for": "Flexibility and strategic thinking in legal practice."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work in the legal field?",
+      "model_answer": "I am motivated by the opportunity to make a difference in people's lives through the law. I find it fulfilling to advocate for clients and help them navigate complex legal issues. The intellectual challenge of analyzing cases and developing strategies also excites me. Additionally, I am passionate about upholding justice and ensuring that everyone has access to legal representation.",
+      "what_they_look_for": "Passion for the legal profession and understanding of personal motivations."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this role?",
+      "model_answer": "Based on my research and understanding of the market, as well as my experience and qualifications, I believe a salary in the range of $100,000 to $120,000 is appropriate for this role. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the firm.",
+      "what_they_look_for": "Realistic salary expectations and negotiation skills."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "How do you ensure you fit into a firm's culture?",
+      "model_answer": "I believe that fitting into a firm's culture starts with understanding its values and mission. I make it a point to research the firm’s culture through its website, social media, and by speaking with current employees. During interviews, I ask questions about team dynamics and collaboration. I also reflect on my own values and ensure they align with the firm’s, as I believe this is crucial for long-term success and job satisfaction.",
+      "what_they_look_for": "Cultural awareness and proactive engagement."
+    }
+  ],
+  "prep_checklist": [
+    "Review key legal principles and recent case law relevant to your practice area.",
+    "Familiarize yourself with the firm's culture and values through their website and employee testimonials.",
+    "Practice your responses to behavioral questions using the STAR method.",
+    "Prepare specific examples from your experience that highlight your skills and achievements.",
+    "Research common salary ranges for your role and be ready to discuss your expectations.",
+    "Gather questions to ask the interviewer about the firm and the role to demonstrate your interest.",
+    "Ensure your legal documents, such as your resume and references, are up-to-date and tailored to the position."
+  ]
+}

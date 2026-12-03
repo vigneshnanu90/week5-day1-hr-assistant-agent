@@ -1,0 +1,91 @@
+{
+  "code": "47-2111.00",
+  "title": "Electricians",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you explain the process you follow when diagnosing a malfunctioning electrical system?",
+      "model_answer": "When diagnosing a malfunctioning electrical system, I first gather information about the symptoms and any previous issues reported. I then use a multimeter to check voltage levels and continuity in the circuit. If I identify any faulty components, I replace them and test the system again to ensure it operates correctly. This systematic approach helps me pinpoint the issue efficiently and ensures safety.",
+      "what_they_look_for": "The interviewer is assessing your troubleshooting skills, systematic approach, and understanding of electrical systems."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "What safety protocols do you follow when working with high-voltage systems?",
+      "model_answer": "When working with high-voltage systems, I always adhere to the safety protocols outlined in the National Electrical Code. This includes wearing appropriate personal protective equipment, ensuring that the power is turned off before beginning work, and using insulated tools. I also maintain a safe distance from live wires and use lockout/tagout procedures to prevent accidental energization.",
+      "what_they_look_for": "The interviewer is looking for knowledge of safety standards and practices in high-voltage environments."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Describe your experience with installing and maintaining electrical control systems. What specific tools do you use?",
+      "model_answer": "I have extensive experience installing and maintaining electrical control systems, including PLCs and relay-based systems. I typically use tools such as multimeters, oscilloscopes, and specialized software for programming and troubleshooting. My hands-on experience has taught me how to calibrate and test these systems to ensure optimal performance.",
+      "what_they_look_for": "The interviewer is assessing your technical expertise and familiarity with tools related to electrical control systems."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What types of electrical codes are you familiar with, and how do you ensure compliance?",
+      "model_answer": "I am familiar with the National Electrical Code (NEC) and local building codes. To ensure compliance, I always review the relevant codes before starting a project and consult them throughout the installation process. Additionally, I stay updated on any changes to the codes through continuing education and training.",
+      "what_they_look_for": "The interviewer is looking for knowledge of electrical codes and commitment to compliance."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Can you explain how you would approach a project that requires both electrical installation and troubleshooting?",
+      "model_answer": "For a project requiring both installation and troubleshooting, I would start by carefully reviewing the project specifications and plans. I would then proceed with the installation, ensuring all connections are secure and compliant with codes. After installation, I would conduct thorough testing to identify any issues, using diagnostic tools to troubleshoot and resolve any problems before finalizing the project.",
+      "what_they_look_for": "The interviewer is assessing your project management skills and ability to integrate installation with troubleshooting."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time when you had to work under pressure to meet a deadline. What was the situation, and how did you handle it?",
+      "model_answer": "In my previous job, we had a tight deadline to complete electrical installations for a new building. The project was behind schedule due to delays in material delivery. I organized a team meeting to prioritize tasks and delegated responsibilities based on each member's strengths. We worked extra hours and communicated closely with suppliers to expedite deliveries. As a result, we completed the project on time, and the client was very satisfied with our work.",
+      "what_they_look_for": "The interviewer is looking for your ability to work under pressure, teamwork, and problem-solving skills."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a situation where you identified a safety hazard on the job. What actions did you take?",
+      "model_answer": "While working on a commercial site, I noticed that some wiring was exposed in a high-traffic area, presenting a safety hazard. I immediately reported it to my supervisor and cordoned off the area to prevent accidents. I then worked with the team to reroute the wiring and secure it properly. This proactive approach ensured the safety of everyone on site and reinforced the importance of safety protocols.",
+      "what_they_look_for": "The interviewer is assessing your awareness of safety issues and your initiative in addressing them."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Can you give an example of a time when you had to train or mentor a junior electrician? What approach did you take?",
+      "model_answer": "I once mentored a junior electrician who was struggling with wiring installations. I took the time to explain the concepts behind the work and demonstrated the techniques step-by-step. I encouraged him to ask questions and provided constructive feedback on his work. Over time, he gained confidence and improved his skills significantly, which was rewarding for both of us.",
+      "what_they_look_for": "The interviewer is looking for your leadership skills and ability to teach others."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What motivates you to work as an electrician, and what do you find most rewarding about this profession?",
+      "model_answer": "I am motivated by the challenge of solving complex electrical problems and the satisfaction of seeing a project come to life through my work. The most rewarding aspect of being an electrician is knowing that I contribute to the safety and functionality of buildings and infrastructure. It’s fulfilling to see the direct impact of my work on people's lives.",
+      "what_they_look_for": "The interviewer is assessing your passion for the profession and alignment with the company's values."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What are your salary expectations for this position?",
+      "model_answer": "Based on my experience and the industry standards in this area, I am looking for a salary in the range of $60,000 to $70,000 per year. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the company.",
+      "what_they_look_for": "The interviewer is looking for your understanding of market rates and flexibility in salary discussions."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "How do you ensure that you stay updated with the latest technologies and regulations in the electrical field?",
+      "model_answer": "I stay updated with the latest technologies and regulations by attending workshops, webinars, and industry conferences. I also subscribe to professional journals and participate in online forums where electricians share insights and experiences. Continuous learning is important to me, and I make it a priority to keep my skills and knowledge current.",
+      "what_they_look_for": "The interviewer is assessing your commitment to professional development and staying informed in your field."
+    }
+  ],
+  "prep_checklist": [
+    "Review the National Electrical Code and local regulations to ensure compliance knowledge.",
+    "Practice using diagnostic tools like multimeters and oscilloscopes to troubleshoot systems.",
+    "Prepare examples of past projects that demonstrate your technical skills and problem-solving abilities.",
+    "Research the company’s values and culture to align your answers with their expectations.",
+    "Think about your salary expectations and be ready to discuss them confidently."
+  ]
+}

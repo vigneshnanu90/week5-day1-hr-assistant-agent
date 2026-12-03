@@ -1,0 +1,92 @@
+{
+  "code": "15-1251.00",
+  "title": "Computer Programmers",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What programming languages are you most proficient in, and how have you used them in your previous projects?",
+      "model_answer": "I am most proficient in C# and Java. In my last project, I used C# to develop a web application that managed user data and integrated with a SQL Server database. I also utilized Java for backend services, ensuring seamless communication between the frontend and the database. My familiarity with these languages allowed me to optimize performance and enhance user experience effectively.",
+      "what_they_look_for": "Proficiency in relevant programming languages and practical application in projects."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you explain the process you follow for debugging a program?",
+      "model_answer": "When debugging a program, I first replicate the issue to understand its context. I then use debugging tools to step through the code, inspecting variables and control flow. I also check logs for any error messages. Once I identify the root cause, I implement a fix and run tests to ensure the issue is resolved without introducing new bugs. Finally, I document the problem and solution for future reference.",
+      "what_they_look_for": "Understanding of debugging processes and problem-solving skills."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Describe your experience with version control systems, particularly Git. How do you manage code collaboration in a team?",
+      "model_answer": "I have extensive experience with Git for version control. In my last role, I used Git to manage code collaboration among a team of developers. We followed a branching strategy where each feature was developed in a separate branch. I also conducted code reviews through pull requests, which helped maintain code quality and facilitated knowledge sharing among team members. This approach minimized conflicts and streamlined our development process.",
+      "what_they_look_for": "Experience with Git and ability to collaborate effectively in a team environment."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What is your approach to writing documentation for your code?",
+      "model_answer": "I believe that clear documentation is crucial for maintainability. I start by writing comments within the code to explain complex logic and functions. Additionally, I create external documentation that outlines the overall architecture, usage instructions, and any dependencies. This ensures that other developers can easily understand and work with my code in the future. I also update the documentation whenever I make significant changes to the codebase.",
+      "what_they_look_for": "Ability to write clear and useful documentation for code."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "How do you ensure the quality of your code before deployment?",
+      "model_answer": "To ensure code quality before deployment, I implement a combination of unit testing, integration testing, and code reviews. I write unit tests for critical functions and use automated testing frameworks to run these tests regularly. I also conduct integration tests to verify that different modules work together as expected. Finally, I participate in peer code reviews to catch potential issues and gather feedback, which helps improve the overall quality of the code before it goes live.",
+      "what_they_look_for": "Understanding of testing methodologies and commitment to code quality."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time when you had to learn a new programming language or technology quickly. What was the situation and how did you handle it?",
+      "model_answer": "In my previous job, we decided to transition from a legacy system to a new platform that required proficiency in Python, which I had limited experience with. The situation was urgent as we had tight deadlines. I dedicated extra hours to online courses and documentation, and I also reached out to colleagues who were experienced in Python for guidance. Within a few weeks, I was able to contribute effectively to the project, and we successfully launched the new system on time.",
+      "what_they_look_for": "Ability to learn quickly and adapt to new technologies."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a situation where you faced a significant challenge in a project. How did you overcome it?",
+      "model_answer": "During a project, we encountered a critical bug just days before the release. The situation was tense, and the team was under pressure. I organized a meeting to brainstorm solutions and assigned specific tasks based on each member's strengths. I took the lead in debugging the code and worked late hours to ensure we met the deadline. Ultimately, we resolved the issue and delivered the project on time, which strengthened our team's collaboration and morale.",
+      "what_they_look_for": "Problem-solving skills and ability to work under pressure."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Can you give an example of how you handled a conflict with a team member? What was the outcome?",
+      "model_answer": "In a previous project, I had a disagreement with a colleague regarding the implementation of a feature. The situation escalated as we both felt strongly about our approaches. I suggested we sit down and discuss our perspectives openly. We reviewed the requirements together and realized that a hybrid approach would work best. This not only resolved our conflict but also improved the feature's functionality. We ended up presenting our solution to the team, and it was well-received.",
+      "what_they_look_for": "Conflict resolution skills and ability to collaborate effectively."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work as a computer programmer?",
+      "model_answer": "I am motivated by the challenge of solving complex problems and the satisfaction of creating software that improves people's lives. I enjoy the process of transforming ideas into functional applications and the continuous learning that comes with the ever-evolving technology landscape. Being part of a team that collaborates to innovate and deliver high-quality products is also a significant motivator for me.",
+      "what_they_look_for": "Genuine passion for programming and understanding of personal motivation."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this role?",
+      "model_answer": "Based on my research and understanding of the industry standards for this role, along with my experience and skills, I am looking for a salary in the range of $80,000 to $90,000. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the company.",
+      "what_they_look_for": "Realistic salary expectations and willingness to negotiate."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "How do you see yourself fitting into our company culture?",
+      "model_answer": "I believe I would fit well into your company culture because I value collaboration, innovation, and continuous improvement, which are core principles of your organization. I thrive in environments where team members support each other and share knowledge. Additionally, I appreciate your commitment to professional development, as I am always looking to enhance my skills and contribute to the team's success.",
+      "what_they_look_for": "Cultural fit and alignment with company values."
+    }
+  ],
+  "prep_checklist": [
+    "Review key programming languages and technologies relevant to the role.",
+    "Practice explaining your past projects and the technologies used.",
+    "Prepare specific examples for behavioral questions using the STAR method.",
+    "Research the company's culture and values to align your answers.",
+    "Review common salary ranges for the position in your area.",
+    "Familiarize yourself with version control systems like Git and their best practices."
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "code": "27-3031.00",
+  "title": "Public Relations Specialists",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What strategies do you use to measure the effectiveness of a public relations campaign?",
+      "model_answer": "I typically use a combination of metrics to measure the effectiveness of a PR campaign. This includes tracking media coverage, analyzing social media engagement, and conducting surveys to gauge public perception. For instance, after a recent campaign, I used media monitoring tools to quantify the number of mentions and the sentiment of those mentions, which helped us understand the overall impact and areas for improvement.",
+      "what_they_look_for": "Understanding of PR metrics and evaluation methods."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Can you describe your experience with crisis communication and how you handled a specific crisis?",
+      "model_answer": "In my previous role, we faced a crisis when a product recall was announced. I quickly developed a crisis communication plan that included a press release, social media updates, and direct communication with stakeholders. I coordinated with our legal team to ensure accuracy and transparency. As a result, we managed to maintain customer trust and received positive feedback on our handling of the situation.",
+      "what_they_look_for": "Experience and effectiveness in crisis management."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What tools or software do you use for managing public relations tasks?",
+      "model_answer": "I regularly use tools like Cision for media monitoring and outreach, Hootsuite for social media management, and Google Analytics to track website traffic related to our PR efforts. Additionally, I utilize Adobe Creative Cloud for creating visual content, which enhances our press releases and social media posts.",
+      "what_they_look_for": "Familiarity with relevant PR tools and technologies."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "How do you stay updated on industry trends and news relevant to public relations?",
+      "model_answer": "I subscribe to several industry newsletters, follow key influencers on social media, and participate in webinars and conferences. I also engage with professional organizations like PRSA, which provides valuable resources and networking opportunities to stay informed about the latest trends and best practices.",
+      "what_they_look_for": "Commitment to professional development and industry knowledge."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Describe your experience with writing press releases. What key elements do you include?",
+      "model_answer": "I have written numerous press releases throughout my career. I always ensure to include the 5 W's: who, what, when, where, and why. Additionally, I focus on crafting a compelling headline and lead paragraph to grab attention, followed by quotes from key stakeholders to add credibility. Lastly, I include a boilerplate about the organization for context.",
+      "what_they_look_for": "Writing skills and understanding of press release structure."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time when you had to manage multiple projects with tight deadlines. How did you prioritize?",
+      "model_answer": "In my previous job, I was tasked with managing three major campaigns simultaneously. I started by assessing the deadlines and the impact of each project. I created a priority matrix and communicated with my team to delegate tasks effectively. By focusing on high-impact activities first and maintaining open communication, we successfully launched all campaigns on time, resulting in increased media coverage for our organization.",
+      "what_they_look_for": "Time management and prioritization skills."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Describe a situation where you had to deal with negative publicity. What actions did you take?",
+      "model_answer": "Once, our organization faced negative publicity due to a misunderstanding about our product. I quickly organized a press conference to address the issue directly. I prepared a clear message outlining the facts and invited key stakeholders to share their perspectives. This proactive approach not only clarified the situation but also restored public confidence in our brand, as reflected in the subsequent positive media coverage.",
+      "what_they_look_for": "Crisis management and communication skills."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Can you give an example of how you successfully built relationships with media representatives?",
+      "model_answer": "In my last role, I made it a priority to establish relationships with local journalists. I reached out to them regularly with updates about our initiatives and invited them to events. By providing them with valuable information and being responsive to their inquiries, I built trust and rapport. This resulted in increased media coverage and positive stories about our organization.",
+      "what_they_look_for": "Networking and relationship-building skills."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work in public relations?",
+      "model_answer": "I am motivated by the opportunity to shape narratives and influence public perception. I find it rewarding to help organizations communicate their values and connect with their audiences. The dynamic nature of PR, where no two days are the same, keeps me engaged and passionate about my work.",
+      "what_they_look_for": "Genuine interest in the field of public relations."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this role?",
+      "model_answer": "Based on my research and understanding of the industry standards for a Public Relations Specialist with my level of experience, I believe a salary range of $60,000 to $75,000 is appropriate. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the organization.",
+      "what_they_look_for": "Realistic salary expectations and openness to negotiation."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "How do you see yourself fitting into our company culture?",
+      "model_answer": "I believe my values align closely with your company culture, particularly your emphasis on collaboration and innovation. I thrive in team-oriented environments where creativity is encouraged, and I am excited about the opportunity to contribute to a culture that values open communication and community engagement.",
+      "what_they_look_for": "Cultural fit and alignment with company values."
+    }
+  ],
+  "prep_checklist": [
+    "Research the company and its recent PR campaigns.",
+    "Prepare a portfolio of your previous work, including press releases and campaign examples.",
+    "Practice your responses to behavioral questions using the STAR method.",
+    "Familiarize yourself with current trends in public relations and media.",
+    "Review common PR tools and software you have experience with.",
+    "Prepare thoughtful questions to ask the interviewer about the role and company culture.",
+    "Dress appropriately for the interview to reflect professionalism."
+  ]
+}

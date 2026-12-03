@@ -1,0 +1,93 @@
+{
+  "code": "27-1024.00",
+  "title": "Graphic Designers",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What design software are you most proficient in, and how have you used it in your previous projects?",
+      "model_answer": "I am most proficient in Adobe Creative Cloud, particularly Photoshop and Illustrator. In my previous role, I used Photoshop to create marketing materials for a product launch, including social media graphics and print ads. I also utilized Illustrator for logo design, ensuring that the logos were scalable and versatile for various applications.",
+      "what_they_look_for": "Proficiency in design tools and ability to apply them in practical scenarios."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you describe your process for creating a brand logo from concept to final design?",
+      "model_answer": "My process begins with research to understand the brand’s values and target audience. I then sketch initial ideas and create digital drafts in Illustrator. After receiving feedback from the client, I refine the design, focusing on color schemes and typography. Finally, I prepare the logo in various formats for different uses, ensuring it meets all specifications.",
+      "what_they_look_for": "Understanding of design processes and client collaboration."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "How do you ensure your designs are accessible and user-friendly, especially for web projects?",
+      "model_answer": "To ensure accessibility, I follow the Web Content Accessibility Guidelines (WCAG). This includes using sufficient color contrast, providing alt text for images, and ensuring that the design is navigable via keyboard. I also conduct user testing with diverse groups to gather feedback on usability, making adjustments as necessary to enhance the user experience.",
+      "what_they_look_for": "Knowledge of accessibility standards and user-centered design."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What is your experience with creating animated graphics, and which tools do you prefer?",
+      "model_answer": "I have created animated graphics using Adobe After Effects and Canva. For instance, I developed a series of animated social media posts for a campaign that increased engagement by 30%. I prefer After Effects for more complex animations due to its advanced features, but I find Canva useful for quick, simple animations.",
+      "what_they_look_for": "Experience with animation tools and ability to measure impact."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Describe a challenging design project you worked on and how you overcame the difficulties involved.",
+      "model_answer": "I worked on a project where the client had a very tight deadline for a major product launch. The challenge was to create a comprehensive branding package in just two weeks. I prioritized tasks, communicated regularly with the client for feedback, and delegated some tasks to junior designers. We successfully delivered the project on time, and the client was thrilled with the results.",
+      "what_they_look_for": "Problem-solving skills and ability to work under pressure."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time when you received constructive criticism on your work. How did you respond?",
+      "model_answer": "In a previous role, I presented a design that I was very proud of, but my supervisor pointed out that it didn’t align with the brand’s identity. I took the feedback positively, asked for specific suggestions, and revised the design accordingly. This experience taught me the importance of aligning creative work with brand values and improved my design skills significantly.",
+      "what_they_look_for": "Receptiveness to feedback and ability to adapt."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a situation where you had to collaborate with a difficult team member. How did you handle it?",
+      "model_answer": "I once worked with a team member who had a very different design aesthetic. To address this, I initiated a meeting where we discussed our perspectives and found common ground. We agreed to combine elements from both styles, which resulted in a unique final product that satisfied both of our visions. This experience reinforced the value of open communication in teamwork.",
+      "what_they_look_for": "Collaboration skills and conflict resolution."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Can you give an example of a project where you had to manage multiple deadlines? How did you ensure everything was completed on time?",
+      "model_answer": "I was tasked with three projects due in the same week. I created a detailed schedule, breaking each project into smaller tasks with specific deadlines. I prioritized based on complexity and client needs, and I communicated regularly with clients to manage expectations. By staying organized and focused, I completed all projects on time, receiving positive feedback from each client.",
+      "what_they_look_for": "Time management and organizational skills."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work as a graphic designer?",
+      "model_answer": "I am motivated by the ability to bring ideas to life through visual storytelling. I love the challenge of solving problems creatively and seeing how my designs can impact a brand's success. The dynamic nature of design keeps me engaged and constantly learning, which is something I truly value in my career.",
+      "what_they_look_for": "Passion for the role and understanding of personal motivation."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this position?",
+      "model_answer": "Based on my research and understanding of the industry standards for a graphic designer with my experience, I believe a salary range of $60,000 to $75,000 is appropriate. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the company.",
+      "what_they_look_for": "Realistic salary expectations and willingness to negotiate."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "How do you see yourself fitting into our company culture?",
+      "model_answer": "I believe I would fit well into your company culture as I value collaboration and creativity, which I see reflected in your team’s projects. I appreciate a workplace that encourages innovation and open communication, and I am excited about the opportunity to contribute my skills while also learning from my colleagues.",
+      "what_they_look_for": "Cultural fit and alignment with company values."
+    }
+  ],
+  "prep_checklist": [
+    "Review your portfolio and be prepared to discuss specific projects.",
+    "Familiarize yourself with the company's design style and recent projects.",
+    "Practice answering behavioral questions using the STAR method.",
+    "Prepare questions to ask the interviewer about the team and company culture.",
+    "Research industry salary standards to set realistic expectations.",
+    "Update your resume and tailor it to highlight relevant experience.",
+    "Ensure you can articulate your design process and tools used."
+  ]
+}

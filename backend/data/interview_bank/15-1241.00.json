@@ -1,0 +1,93 @@
+{
+  "code": "15-1241.00",
+  "title": "Computer Network Architects",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you explain the differences between LAN, WAN, and MAN?",
+      "model_answer": "LAN (Local Area Network) connects devices within a small geographic area, like a home or office. WAN (Wide Area Network) spans larger areas, often connecting multiple LANs, such as across cities or countries. MAN (Metropolitan Area Network) is larger than a LAN but smaller than a WAN, typically covering a city. Understanding these distinctions helps in designing networks that meet specific needs and performance requirements.",
+      "what_they_look_for": "Understanding of network types and their applications."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "How would you approach designing a network for a new office location?",
+      "model_answer": "First, I would assess the office's requirements, including the number of users, types of applications, and expected traffic. Then, I would design the network topology, selecting appropriate hardware like routers and switches. I would also consider security measures, such as firewalls and VPNs. Finally, I would create a detailed implementation plan, including timelines and testing protocols to ensure the network meets performance standards.",
+      "what_they_look_for": "Ability to design and plan a network based on specific requirements."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What tools do you use for network monitoring and troubleshooting?",
+      "model_answer": "I frequently use tools like Wireshark for packet analysis, SolarWinds for network performance monitoring, and Nagios for system alerts. These tools help me identify bottlenecks, troubleshoot issues, and ensure optimal network performance. I also rely on command-line tools like ping and traceroute for quick diagnostics.",
+      "what_they_look_for": "Familiarity with network monitoring tools and troubleshooting techniques."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Describe your experience with cloud networking solutions, particularly AWS or Azure.",
+      "model_answer": "I have extensive experience with AWS, where I've designed and implemented VPCs, set up security groups, and managed EC2 instances. I also utilized AWS Direct Connect for hybrid cloud solutions. In Azure, I have configured virtual networks and integrated on-premises networks with Azure services. My focus has been on ensuring security and scalability in cloud environments.",
+      "what_they_look_for": "Experience with cloud networking and specific platforms."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What is BGP, and why is it important in network architecture?",
+      "model_answer": "BGP, or Border Gateway Protocol, is a standardized exterior gateway protocol used to exchange routing information between different autonomous systems on the internet. It's crucial for determining the best paths for data transmission, ensuring efficient and reliable routing. Understanding BGP is essential for designing robust network architectures that can handle large-scale traffic.",
+      "what_they_look_for": "Knowledge of BGP and its role in network design."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time you had to troubleshoot a complex network issue. What was the situation, and what did you do?",
+      "model_answer": "In my previous role, we experienced a significant network outage affecting multiple departments. I quickly gathered a team to assess the situation. We identified that a misconfigured router was causing the issue. I led the troubleshooting process, coordinating with the vendor for support. We resolved the issue within two hours, minimizing downtime and restoring service. This experience reinforced the importance of teamwork and effective communication during crises.",
+      "what_they_look_for": "Problem-solving skills and ability to work under pressure."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a situation where you had to communicate technical information to a non-technical audience. How did you ensure they understood?",
+      "model_answer": "I once had to present a network upgrade plan to the management team, who had limited technical knowledge. I simplified the technical jargon and used visuals to illustrate the benefits of the upgrade, such as improved performance and security. I encouraged questions throughout the presentation, ensuring they felt comfortable and understood the implications of the changes. Their positive feedback indicated that my approach was effective.",
+      "what_they_look_for": "Communication skills and ability to tailor information to the audience."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Can you give an example of a project where you had to collaborate with others? What was your role, and what was the outcome?",
+      "model_answer": "I worked on a project to redesign our company's network infrastructure. My role was to collaborate with the IT team and external vendors. I facilitated meetings to gather requirements and ensure everyone was aligned on the project goals. By fostering open communication, we completed the project ahead of schedule, resulting in a more efficient network that improved overall productivity.",
+      "what_they_look_for": "Teamwork and collaboration skills."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work in network architecture?",
+      "model_answer": "I am motivated by the challenge of designing efficient and secure networks that support business operations. I enjoy problem-solving and the continuous learning that comes with advancements in technology. Being able to see the direct impact of my work on an organization's success is incredibly rewarding for me.",
+      "what_they_look_for": "Passion for the field and understanding of personal motivations."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this role?",
+      "model_answer": "Based on my research and experience in network architecture, I believe a salary range of $90,000 to $110,000 is appropriate for this position. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the company.",
+      "what_they_look_for": "Realistic salary expectations and negotiation skills."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "How do you see yourself fitting into our company culture?",
+      "model_answer": "I value collaboration and innovation, which I understand are key aspects of your company culture. I thrive in environments that encourage teamwork and continuous improvement. I believe my proactive approach and commitment to excellence align well with your team's values, and I am excited about the opportunity to contribute positively to the culture here.",
+      "what_they_look_for": "Cultural fit and alignment with company values."
+    }
+  ],
+  "prep_checklist": [
+    "Review the fundamentals of LAN, WAN, and MAN.",
+    "Familiarize yourself with common network monitoring tools and their functionalities.",
+    "Practice explaining technical concepts in simple terms for non-technical audiences.",
+    "Prepare examples of past projects that demonstrate your teamwork and problem-solving skills.",
+    "Research the company’s culture and values to tailor your responses accordingly.",
+    "Understand current trends in cloud networking, particularly AWS and Azure.",
+    "Be ready to discuss your salary expectations based on industry standards."
+  ]
+}

@@ -1,3 +1,13 @@
 venv/
 .env
 __pycache__/
+.pytest_cache/
+
+# backend generated data
+backend/data/chroma/
+backend/data/onet/raw/
+backend/data/*.db
+
+# frontend
+frontend/node_modules/
+frontend/dist/

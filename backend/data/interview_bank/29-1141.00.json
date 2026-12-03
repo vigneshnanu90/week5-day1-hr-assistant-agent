@@ -1,0 +1,93 @@
+{
+  "code": "29-1141.00",
+  "title": "Registered Nurses",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you explain the process of administering medications to patients and how you monitor for side effects?",
+      "model_answer": "When administering medications, I first verify the patient's identity and check the medication against the prescription. I ensure the correct dosage and route of administration. After administering the medication, I monitor the patient for any adverse reactions by observing their vital signs and asking about any discomfort. I document the administration and any side effects in the patient's medical record to ensure continuity of care.",
+      "what_they_look_for": "The interviewer is assessing the candidate's knowledge of medication administration protocols and their ability to monitor patient safety."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Describe your experience with electronic health record (EHR) systems. Which systems have you used, and how do you ensure accurate documentation?",
+      "model_answer": "I have extensive experience using Epic Systems and MEDITECH for electronic health records. I ensure accurate documentation by double-checking patient information before entering it into the system and using standardized templates for consistency. I also regularly review and update records to reflect any changes in the patient's condition or treatment plan, which helps maintain accurate and up-to-date information for the healthcare team.",
+      "what_they_look_for": "The interviewer is looking for familiarity with EHR systems and attention to detail in documentation."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What steps do you take to assess a patient's health needs during an initial evaluation?",
+      "model_answer": "During an initial evaluation, I conduct a thorough assessment that includes taking the patient's medical history, performing a physical examination, and asking about their symptoms and concerns. I also assess their home environment and lifestyle factors that may affect their health. This comprehensive approach helps me identify potential health issues and develop an appropriate care plan tailored to the patient's needs.",
+      "what_they_look_for": "The interviewer wants to see the candidate's assessment skills and their ability to gather relevant patient information."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "How do you prioritize tasks when managing multiple patients in a busy healthcare setting?",
+      "model_answer": "I prioritize tasks by first assessing the urgency of each patient's needs. I use a systematic approach, focusing on critical patients who require immediate attention while ensuring that I check in regularly with others. I also communicate with my team to delegate tasks effectively and ensure that all patients receive the care they need in a timely manner.",
+      "what_they_look_for": "The interviewer is assessing the candidate's time management and prioritization skills."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Can you discuss a time when you had to modify a patient's treatment plan? What prompted the change and what was the outcome?",
+      "model_answer": "I had a patient whose condition worsened after starting a new medication. I monitored their symptoms closely and consulted with the healthcare team. We decided to modify the treatment plan by adjusting the dosage and adding a complementary therapy. This change led to significant improvement in the patient's condition, and they were able to return to their normal activities within a week.",
+      "what_they_look_for": "The interviewer is looking for critical thinking and decision-making skills in patient care."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time you had to deal with a difficult patient. What was the situation and how did you handle it?",
+      "model_answer": "In my previous role, I encountered a patient who was frustrated and upset about their treatment plan. I took the time to listen to their concerns and validated their feelings. I explained the reasons behind the treatment plan and offered alternatives that aligned with their preferences. By the end of our conversation, the patient felt heard and agreed to proceed with the plan, which improved their compliance and overall satisfaction.",
+      "what_they_look_for": "The interviewer is assessing interpersonal skills and ability to handle conflict."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a situation where you had to work as part of a team to achieve a common goal. What was your role?",
+      "model_answer": "During a community health fair, I worked with a team of nurses and volunteers to provide health screenings. My role was to coordinate the nursing staff and ensure we had all necessary supplies. I also took the lead in educating attendees about health maintenance. Our teamwork resulted in successfully screening over 200 individuals and providing valuable health information, which was very rewarding.",
+      "what_they_look_for": "The interviewer is looking for teamwork and collaboration skills."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Can you provide an example of a time when you had to make a quick decision in a high-pressure situation? What was the outcome?",
+      "model_answer": "I once had a patient who suddenly went into cardiac arrest during my shift. I quickly called for help while starting CPR and using the defibrillator. The team arrived promptly, and we were able to stabilize the patient. The quick decision to act immediately contributed to a positive outcome, and the patient was later transferred to the ICU for further care.",
+      "what_they_look_for": "The interviewer is assessing the candidate's ability to perform under pressure and make critical decisions."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivated you to become a registered nurse?",
+      "model_answer": "I was motivated to become a registered nurse because I have always had a passion for helping others and making a difference in their lives. My experiences volunteering in healthcare settings solidified my desire to pursue this career, as I witnessed the impact that compassionate care can have on patients and their families. I find fulfillment in being part of a team that promotes health and well-being.",
+      "what_they_look_for": "The interviewer is looking for genuine motivation and passion for nursing."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this position?",
+      "model_answer": "Based on my research and understanding of the role, as well as my experience and qualifications, I believe a salary in the range of $70,000 to $80,000 would be appropriate. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the organization.",
+      "what_they_look_for": "The interviewer is assessing the candidate's understanding of their worth and flexibility."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "How do you ensure you fit into a team-oriented culture?",
+      "model_answer": "I believe that communication and collaboration are key to fitting into a team-oriented culture. I make an effort to build relationships with my colleagues by being approachable and supportive. I actively participate in team meetings and contribute ideas, while also being open to feedback. This approach helps foster a positive work environment and enhances teamwork.",
+      "what_they_look_for": "The interviewer is looking for cultural fit and teamwork orientation."
+    }
+  ],
+  "prep_checklist": [
+    "Review the nursing care protocols and medication administration guidelines.",
+    "Familiarize yourself with the EHR systems mentioned in the job description.",
+    "Prepare specific examples of past experiences using the STAR method.",
+    "Research the healthcare facility's values and culture to align your answers.",
+    "Practice common interview questions with a friend or mentor.",
+    "Ensure you have questions ready to ask the interviewer about the role and team.",
+    "Dress professionally and prepare any necessary documents for the interview."
+  ]
+}

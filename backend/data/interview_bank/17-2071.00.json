@@ -1,0 +1,93 @@
+{
+  "code": "17-2071.00",
+  "title": "Electrical Engineers",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "Can you explain the process you follow for designing an electrical circuit?",
+      "model_answer": "When designing an electrical circuit, I start by defining the requirements and specifications based on the project needs. I then use software like AutoCAD or MATLAB to create the initial schematic. After that, I perform simulations to test the circuit's performance under various conditions. Once satisfied, I prepare detailed documentation and collaborate with the manufacturing team to ensure compliance with safety and operational standards.",
+      "what_they_look_for": "The interviewer is assessing your technical knowledge, design process, and familiarity with engineering tools."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Describe a challenging electrical engineering project you worked on. What were the key challenges and how did you overcome them?",
+      "model_answer": "In a recent project, I was tasked with designing a power distribution system for a new industrial facility. The main challenge was to ensure reliability while minimizing costs. I conducted a thorough analysis of different materials and configurations, and after several iterations, I optimized the design to use a combination of standard components and custom solutions. This not only met the budget but also improved the system's efficiency by 15%.",
+      "what_they_look_for": "The interviewer is looking for problem-solving skills, technical expertise, and the ability to manage complex projects."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "What software tools are you proficient in for electrical design and analysis?",
+      "model_answer": "I am proficient in several software tools, including AutoCAD for drafting, ETAP for power system analysis, and MATLAB for simulations. I also have experience with Python for scripting and automating tasks, which has helped me streamline workflows and improve efficiency in my projects.",
+      "what_they_look_for": "The interviewer wants to know your technical skills and familiarity with industry-standard tools."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "How do you ensure compliance with safety standards in your electrical designs?",
+      "model_answer": "To ensure compliance with safety standards, I stay updated on the latest regulations and codes relevant to electrical engineering. During the design phase, I incorporate safety features such as circuit breakers and fuses, and I conduct thorough testing of prototypes. Additionally, I collaborate with safety officers to review designs and ensure that all installations meet the required safety standards.",
+      "what_they_look_for": "The interviewer is assessing your knowledge of safety regulations and your commitment to maintaining high safety standards."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Can you discuss your experience with renewable energy systems? What challenges did you face?",
+      "model_answer": "I have worked on several renewable energy projects, including solar and wind energy systems. One significant challenge was integrating these systems with existing electrical grids. I had to ensure that the energy output was stable and compatible with grid requirements. By using advanced modeling techniques and collaborating with grid operators, I successfully designed a system that met all operational criteria while maximizing renewable energy usage.",
+      "what_they_look_for": "The interviewer is looking for your experience with emerging technologies and your ability to tackle complex engineering challenges."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time when you had to work under a tight deadline. How did you manage your time?",
+      "model_answer": "In my previous role, I was assigned a project with a very tight deadline due to a client’s urgent needs. I prioritized tasks by breaking the project into smaller milestones and set daily goals. I communicated regularly with my team to ensure everyone was aligned and focused. As a result, we completed the project two days ahead of schedule, which impressed the client and strengthened our relationship.",
+      "what_they_look_for": "The interviewer is assessing your time management skills and ability to work under pressure."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Describe a situation where you had a conflict with a team member. How did you resolve it?",
+      "model_answer": "During a project, I had a disagreement with a colleague regarding the design approach. To resolve it, I suggested we sit down and discuss our perspectives openly. We reviewed the project requirements together and ultimately decided to combine our ideas into a hybrid solution. This not only resolved the conflict but also improved the project outcome by incorporating both of our strengths.",
+      "what_they_look_for": "The interviewer is looking for your conflict resolution skills and ability to collaborate effectively."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "easy",
+      "question": "What motivates you to work in electrical engineering?",
+      "model_answer": "I am motivated by the opportunity to solve complex problems and create innovative solutions that can have a real impact on people's lives. The rapid advancements in technology and the potential for renewable energy excite me, as I believe we can contribute to a more sustainable future through engineering. This passion drives me to continuously learn and improve my skills.",
+      "what_they_look_for": "The interviewer wants to understand your motivation and passion for the field."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this role?",
+      "model_answer": "Based on my research and understanding of the industry standards for electrical engineers with my level of experience, I believe a salary range of $80,000 to $90,000 is appropriate. However, I am open to discussing this further based on the overall compensation package and opportunities for growth within the company.",
+      "what_they_look_for": "The interviewer is assessing your understanding of market rates and your negotiation skills."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "How do you see yourself fitting into our company culture?",
+      "model_answer": "I believe I would fit well into your company culture as I value collaboration, innovation, and continuous improvement, which are core principles of your organization. I thrive in environments where teamwork is encouraged, and I am always eager to share knowledge and learn from others. I appreciate your commitment to sustainability, which aligns with my personal values as well.",
+      "what_they_look_for": "The interviewer is looking for your alignment with the company's values and culture."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "Why do you want to work for our company specifically?",
+      "model_answer": "I am particularly drawn to your company because of its reputation for innovation and commitment to sustainability in electrical engineering. I admire your recent projects in renewable energy and believe that my skills and experience align well with your goals. I am excited about the opportunity to contribute to impactful projects and grow within a company that shares my values.",
+      "what_they_look_for": "The interviewer is assessing your knowledge of the company and your genuine interest in the role."
+    }
+  ],
+  "prep_checklist": [
+    "Research the company and its recent projects to tailor your answers.",
+    "Review key electrical engineering concepts and tools relevant to the role.",
+    "Practice your STAR responses for behavioral questions.",
+    "Prepare specific examples from your past work experience that demonstrate your skills.",
+    "Know your salary expectations and be ready to discuss them confidently.",
+    "Familiarize yourself with the company's culture and values to align your answers.",
+    "Prepare thoughtful questions to ask the interviewer about the role and company."
+  ]
+}

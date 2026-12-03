@@ -1,0 +1,91 @@
+{
+  "code": "11-1021.00",
+  "title": "General and Operations Managers",
+  "generated_by": "gpt-4o-mini (draft, review before relying on it)",
+  "questions": [
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "How do you approach budget management and financial forecasting for your department?",
+      "model_answer": "In my previous role, I implemented a zero-based budgeting approach, where each department had to justify their budget from scratch. This allowed us to identify unnecessary expenditures and allocate resources more effectively. I also utilized historical data and market trends to forecast future financial needs, which helped us stay within budget while still achieving our operational goals.",
+      "what_they_look_for": "Understanding of budget management, financial forecasting, and resource allocation."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "Can you describe a time when you had to implement a new operational process? What steps did you take?",
+      "model_answer": "At my last company, we needed to streamline our supply chain process. I first conducted a thorough analysis of our current operations, identifying bottlenecks and inefficiencies. I then collaborated with department heads to design a new process that incorporated lean principles. After piloting the new process in one department, we gathered feedback and made adjustments before rolling it out company-wide, resulting in a 20% reduction in lead time.",
+      "what_they_look_for": "Experience in process improvement, change management, and collaboration."
+    },
+    {
+      "category": "technical",
+      "difficulty": "medium",
+      "question": "What tools or software do you use for project management and why?",
+      "model_answer": "I primarily use Asana and Microsoft Project for project management. Asana is great for tracking tasks and deadlines in a visually appealing way, which helps my team stay organized. Microsoft Project, on the other hand, is useful for more complex projects where I need to create Gantt charts and manage resources more effectively. I find that using both tools allows me to tailor my approach based on the project's needs.",
+      "what_they_look_for": "Familiarity with project management tools and their applications."
+    },
+    {
+      "category": "technical",
+      "difficulty": "easy",
+      "question": "How do you ensure effective communication across different departments?",
+      "model_answer": "I prioritize regular inter-departmental meetings and use collaboration tools like Slack and Microsoft Teams to facilitate ongoing communication. I also encourage an open-door policy where team members can share updates or concerns directly. This approach has fostered a culture of transparency and collaboration, leading to improved project outcomes.",
+      "what_they_look_for": "Ability to communicate effectively and promote collaboration."
+    },
+    {
+      "category": "technical",
+      "difficulty": "hard",
+      "question": "How do you measure the success of operational initiatives?",
+      "model_answer": "I measure success through key performance indicators (KPIs) that align with our strategic goals. For example, if we implement a new customer service initiative, I track metrics such as customer satisfaction scores, response times, and retention rates. Regularly reviewing these KPIs allows me to assess the impact of our initiatives and make data-driven decisions for future improvements.",
+      "what_they_look_for": "Understanding of performance metrics and data analysis."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Tell me about a time when you had to resolve a conflict within your team. What was the situation, and what did you do?",
+      "model_answer": "In a previous role, two team members had a disagreement over project responsibilities, which was affecting morale. I scheduled a meeting with both individuals to hear their perspectives. I facilitated a discussion where they could express their concerns and work towards a compromise. By the end of the meeting, they agreed on a clear division of tasks, which improved team dynamics and project progress.",
+      "what_they_look_for": "Conflict resolution skills and ability to foster teamwork."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "hard",
+      "question": "Describe a situation where you had to make a difficult decision with limited information. What was the outcome?",
+      "model_answer": "I once had to decide whether to invest in a new technology that could potentially improve our operational efficiency. The data was inconclusive, but I gathered insights from industry trends and consulted with my team. I decided to proceed with a pilot program. The pilot proved successful, leading to a full implementation that increased our efficiency by 30% within six months.",
+      "what_they_look_for": "Decision-making skills under uncertainty and ability to analyze risks."
+    },
+    {
+      "category": "behavioural",
+      "difficulty": "medium",
+      "question": "Can you give an example of how you motivated your team during a challenging project?",
+      "model_answer": "During a particularly challenging project with tight deadlines, I organized weekly check-ins to celebrate small wins and keep morale high. I also encouraged team members to share their ideas for overcoming obstacles. This approach not only kept the team motivated but also fostered a sense of ownership, resulting in the project being completed ahead of schedule.",
+      "what_they_look_for": "Leadership and motivational skills."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "What motivates you to work in operations management?",
+      "model_answer": "I am motivated by the challenge of optimizing processes and improving efficiency. I find it rewarding to see how small changes can lead to significant improvements in productivity and team morale. Additionally, I enjoy collaborating with diverse teams to achieve common goals, which keeps my work dynamic and engaging.",
+      "what_they_look_for": "Understanding of personal motivation and passion for the role."
+    },
+    {
+      "category": "hr",
+      "difficulty": "medium",
+      "question": "What are your salary expectations for this role?",
+      "model_answer": "Based on my research and understanding of the industry standards, I believe a salary range of $90,000 to $110,000 is appropriate for this role, considering my experience and the value I can bring to your organization. However, I am open to discussing this further based on the overall compensation package.",
+      "what_they_look_for": "Realistic salary expectations and willingness to negotiate."
+    },
+    {
+      "category": "hr",
+      "difficulty": "easy",
+      "question": "How do you see yourself fitting into our company culture?",
+      "model_answer": "I believe my values align closely with your company's emphasis on teamwork and innovation. I thrive in collaborative environments where ideas are shared openly, and I am committed to fostering a positive workplace culture. I also appreciate your focus on sustainability, which is a personal passion of mine.",
+      "what_they_look_for": "Cultural fit and alignment with company values."
+    }
+  ],
+  "prep_checklist": [
+    "Research the company and its operational challenges.",
+    "Review your past experiences related to budget management and process improvement.",
+    "Prepare examples for behavioral questions using the STAR method.",
+    "Familiarize yourself with the tools and technologies mentioned in the job description.",
+    "Practice articulating your salary expectations confidently."
+  ]
+}
